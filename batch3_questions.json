@@ -1,0 +1,1302 @@
+[
+  {
+    "id": 371,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a 2D array in C++?",
+    "answer": "A 2D array is an array of arrays, often visualized as a table or matrix with rows and columns.",
+    "code": ""
+  },
+  {
+    "id": 372,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Write the syntax to declare a 2D integer array with 3 rows and 4 columns.",
+    "answer": "int arr[3][4];",
+    "code": ""
+  },
+  {
+    "id": 373,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you initialize a 2x2 integer array during declaration with the values 1, 2, 3, 4?",
+    "answer": "int arr[2][2] = {{1, 2}, {3, 4}};",
+    "code": ""
+  },
+  {
+    "id": 374,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "If a 2D array is declared as arr[3][3], what are the indices of the last element?",
+    "answer": "The last element is at arr[2][2].",
+    "code": ""
+  },
+  {
+    "id": 375,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 6.",
+    "code": "int arr[2][3] = {{1,2,3}, {4,5,6}};\ncout << arr[1][2];"
+  },
+  {
+    "id": 376,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "Which looping construct is typically used to traverse a 2D array?",
+    "answer": "Nested for loops are typically used, with the outer loop iterating over rows and the inner loop over columns.",
+    "code": ""
+  },
+  {
+    "id": 377,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "easy",
+    "type": "debugging",
+    "question": "Find the error in this code snippet.",
+    "answer": "The indices are out of bounds. Valid indices for rows are 0-1 and columns 0-2.",
+    "code": "int arr[2][3];\narr[2][3] = 5;"
+  },
+  {
+    "id": 378,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "What does row-major order mean in the context of 2D arrays in C++?",
+    "answer": "It means that the elements of each row are stored in contiguous memory locations before the next row begins.",
+    "code": ""
+  },
+  {
+    "id": 379,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 3 * 4 elements to fill a 3x4 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 380,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type float with 3 rows and 5 columns?",
+    "answer": "float myMatrix[3][5];",
+    "code": ""
+  },
+  {
+    "id": 381,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 7.",
+    "code": "char arr[2][2] = {{3, 0}, {0, 4}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 382,
+    "topic": "2D Arrays",
+    "subtopic": "Row-wise and column-wise operations",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 15 elements and a 5x3 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 383,
+    "topic": "2D Arrays",
+    "subtopic": "Matrix operations (sum of rows, sum of columns, diagonal elements, transpose)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 3 and 3.",
+    "code": "int arr[4][4];\ncout << arr[4][4];"
+  },
+  {
+    "id": 384,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 4 students in 3 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 4x3 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 385,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 2 * 5 elements to fill a 2x5 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 386,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type double with 5 rows and 3 columns?",
+    "answer": "double myMatrix[5][3];",
+    "code": ""
+  },
+  {
+    "id": 387,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 5.",
+    "code": "int arr[2][2] = {{1, 0}, {0, 4}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 388,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 8 elements and a 2x4 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 389,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 1 and 4.",
+    "code": "char arr[2][5];\ncout << arr[2][5];"
+  },
+  {
+    "id": 390,
+    "topic": "2D Arrays",
+    "subtopic": "Row-wise and column-wise operations",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 4 students in 3 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 4x3 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 391,
+    "topic": "2D Arrays",
+    "subtopic": "Matrix operations (sum of rows, sum of columns, diagonal elements, transpose)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 4 * 3 elements to fill a 4x3 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 392,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type float with 3 rows and 3 columns?",
+    "answer": "float myMatrix[3][3];",
+    "code": ""
+  },
+  {
+    "id": 393,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 19.",
+    "code": "char arr[2][2] = {{10, 0}, {0, 9}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 394,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 6 elements and a 3x2 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 395,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 3 and 2.",
+    "code": "int arr[4][3];\ncout << arr[4][3];"
+  },
+  {
+    "id": 396,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 2 students in 5 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 2x5 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 397,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 2 * 4 elements to fill a 2x4 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 398,
+    "topic": "2D Arrays",
+    "subtopic": "Row-wise and column-wise operations",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type double with 2 rows and 4 columns?",
+    "answer": "double myMatrix[2][4];",
+    "code": ""
+  },
+  {
+    "id": 399,
+    "topic": "2D Arrays",
+    "subtopic": "Matrix operations (sum of rows, sum of columns, diagonal elements, transpose)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 8.",
+    "code": "int arr[2][2] = {{1, 0}, {0, 7}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 400,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 15 elements and a 5x3 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 401,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 1 and 2.",
+    "code": "char arr[2][3];\ncout << arr[2][3];"
+  },
+  {
+    "id": 402,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 3 students in 3 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 3x3 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 403,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 4 * 2 elements to fill a 4x2 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 404,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type float with 5 rows and 2 columns?",
+    "answer": "float myMatrix[5][2];",
+    "code": ""
+  },
+  {
+    "id": 405,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 6.",
+    "code": "char arr[2][2] = {{3, 0}, {0, 3}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 406,
+    "topic": "2D Arrays",
+    "subtopic": "Row-wise and column-wise operations",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 15 elements and a 5x3 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 407,
+    "topic": "2D Arrays",
+    "subtopic": "Matrix operations (sum of rows, sum of columns, diagonal elements, transpose)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 2 and 4.",
+    "code": "int arr[3][5];\ncout << arr[3][5];"
+  },
+  {
+    "id": 408,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 2 students in 4 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 2x4 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 409,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 4 * 4 elements to fill a 4x4 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 410,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type double with 2 rows and 3 columns?",
+    "answer": "double myMatrix[2][3];",
+    "code": ""
+  },
+  {
+    "id": 411,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 11.",
+    "code": "int arr[2][2] = {{10, 0}, {0, 1}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 412,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 8 elements and a 4x2 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 413,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 1 and 4.",
+    "code": "char arr[2][5];\ncout << arr[2][5];"
+  },
+  {
+    "id": 414,
+    "topic": "2D Arrays",
+    "subtopic": "Row-wise and column-wise operations",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 5 students in 3 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 5x3 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 415,
+    "topic": "2D Arrays",
+    "subtopic": "Matrix operations (sum of rows, sum of columns, diagonal elements, transpose)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 2 * 4 elements to fill a 2x4 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 416,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type float with 2 rows and 4 columns?",
+    "answer": "float myMatrix[2][4];",
+    "code": ""
+  },
+  {
+    "id": 417,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 8.",
+    "code": "char arr[2][2] = {{1, 0}, {0, 7}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 418,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 10 elements and a 5x2 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 419,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 1 and 2.",
+    "code": "int arr[2][3];\ncout << arr[2][3];"
+  },
+  {
+    "id": 420,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 3 students in 3 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 3x3 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 421,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 3 * 5 elements to fill a 3x5 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 422,
+    "topic": "2D Arrays",
+    "subtopic": "Row-wise and column-wise operations",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type double with 2 rows and 2 columns?",
+    "answer": "double myMatrix[2][2];",
+    "code": ""
+  },
+  {
+    "id": 423,
+    "topic": "2D Arrays",
+    "subtopic": "Matrix operations (sum of rows, sum of columns, diagonal elements, transpose)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 10.",
+    "code": "int arr[2][2] = {{2, 0}, {0, 8}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 424,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 6 elements and a 2x3 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 425,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 4 and 3.",
+    "code": "char arr[5][4];\ncout << arr[5][4];"
+  },
+  {
+    "id": 426,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 2 students in 5 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 2x5 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 427,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 4 * 3 elements to fill a 4x3 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 428,
+    "topic": "2D Arrays",
+    "subtopic": "Accessing elements with row and column indices",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type float with 4 rows and 4 columns?",
+    "answer": "float myMatrix[4][4];",
+    "code": ""
+  },
+  {
+    "id": 429,
+    "topic": "2D Arrays",
+    "subtopic": "2D array traversal (nested loops)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 17.",
+    "code": "char arr[2][2] = {{9, 0}, {0, 8}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 430,
+    "topic": "2D Arrays",
+    "subtopic": "Row-wise and column-wise operations",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a 1D array of 9 elements and a 3x3 2D array?",
+    "answer": "A 2D array provides syntactic sugar to access elements using row and column semantics, although memory layout is similar.",
+    "code": ""
+  },
+  {
+    "id": 431,
+    "topic": "2D Arrays",
+    "subtopic": "Matrix operations (sum of rows, sum of columns, diagonal elements, transpose)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is wrong with this code?",
+    "answer": "Index out of bounds. The maximum valid indices are 1 and 2.",
+    "code": "int arr[2][3];\ncout << arr[2][3];"
+  },
+  {
+    "id": 432,
+    "topic": "2D Arrays",
+    "subtopic": "Initializing 2D arrays with initializer lists",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You are asked to write a program to store the grades of 5 students in 5 subjects. What data structure would you use?",
+    "answer": "A 2D array of size 5x5 would be appropriate.",
+    "code": ""
+  },
+  {
+    "id": 433,
+    "topic": "2D Arrays",
+    "subtopic": "Common 2D array errors",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need 5 * 4 elements to fill a 5x4 matrix?",
+    "answer": "Because the total number of elements in a 2D array is the product of its dimensions.",
+    "code": ""
+  },
+  {
+    "id": 434,
+    "topic": "2D Arrays",
+    "subtopic": "Memory layout of 2D arrays (row-major order)",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a 2D array of type double with 4 rows and 3 columns?",
+    "answer": "double myMatrix[4][3];",
+    "code": ""
+  },
+  {
+    "id": 435,
+    "topic": "2D Arrays",
+    "subtopic": "2D array declaration and initialization",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 18.",
+    "code": "int arr[2][2] = {{10, 0}, {0, 8}};\ncout << arr[0][0] + arr[1][1];"
+  },
+  {
+    "id": 436,
+    "topic": "Pointers",
+    "subtopic": "What is a pointer? Why use pointers?",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a pointer in C++?",
+    "answer": "A pointer is a variable that stores the memory address of another variable.",
+    "code": ""
+  },
+  {
+    "id": 437,
+    "topic": "Pointers",
+    "subtopic": "Pointer declaration and initialization",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Write the syntax to declare a pointer to an integer.",
+    "answer": "int *ptr;",
+    "code": ""
+  },
+  {
+    "id": 438,
+    "topic": "Pointers",
+    "subtopic": "The address-of operator &",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the purpose of the address-of operator (&)?",
+    "answer": "It is used to get the memory address of a variable.",
+    "code": ""
+  },
+  {
+    "id": 439,
+    "topic": "Pointers",
+    "subtopic": "The dereference operator *",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "What does the dereference operator (*) do when used on a pointer?",
+    "answer": "It accesses the value stored at the memory address the pointer is pointing to.",
+    "code": ""
+  },
+  {
+    "id": 440,
+    "topic": "Pointers",
+    "subtopic": "Pointer arithmetic (increment, decrement)",
+    "difficulty": "medium",
+    "type": "scenario",
+    "question": "If ptr points to an integer and you do ptr++, what happens?",
+    "answer": "The pointer is incremented by the size of an integer (usually 4 bytes), pointing to the next integer in memory.",
+    "code": ""
+  },
+  {
+    "id": 441,
+    "topic": "Pointers",
+    "subtopic": "What is a pointer? Why use pointers?",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like int* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 442,
+    "topic": "Pointers",
+    "subtopic": "Pointer declaration and initialization",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a float?",
+    "answer": "float *ptr;",
+    "code": ""
+  },
+  {
+    "id": 443,
+    "topic": "Pointers",
+    "subtopic": "The address-of operator &",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 45.",
+    "code": "char x = 45;\nchar* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 444,
+    "topic": "Pointers",
+    "subtopic": "The dereference operator *",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 445,
+    "topic": "Pointers",
+    "subtopic": "Pointer arithmetic (increment, decrement)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "int *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 446,
+    "topic": "Pointers",
+    "subtopic": "Pointers and arrays (array name as pointer, traversing arrays with pointers)",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or float array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 447,
+    "topic": "Pointers",
+    "subtopic": "Pointer to pointer",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like char* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 448,
+    "topic": "Pointers",
+    "subtopic": "NULL pointer / nullptr",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a double?",
+    "answer": "double *ptr;",
+    "code": ""
+  },
+  {
+    "id": 449,
+    "topic": "Pointers",
+    "subtopic": "Common pointer errors (dangling pointer, uninitialized pointer, segfault)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 41.",
+    "code": "int x = 41;\nint* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 450,
+    "topic": "Pointers",
+    "subtopic": "sizeof with pointers",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 451,
+    "topic": "Pointers",
+    "subtopic": "What is a pointer? Why use pointers?",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "char *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 452,
+    "topic": "Pointers",
+    "subtopic": "Pointer declaration and initialization",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or double array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 453,
+    "topic": "Pointers",
+    "subtopic": "The address-of operator &",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like int* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 454,
+    "topic": "Pointers",
+    "subtopic": "The dereference operator *",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a float?",
+    "answer": "float *ptr;",
+    "code": ""
+  },
+  {
+    "id": 455,
+    "topic": "Pointers",
+    "subtopic": "Pointer arithmetic (increment, decrement)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 15.",
+    "code": "char x = 15;\nchar* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 456,
+    "topic": "Pointers",
+    "subtopic": "Pointers and arrays (array name as pointer, traversing arrays with pointers)",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 457,
+    "topic": "Pointers",
+    "subtopic": "Pointer to pointer",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "int *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 458,
+    "topic": "Pointers",
+    "subtopic": "NULL pointer / nullptr",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or float array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 459,
+    "topic": "Pointers",
+    "subtopic": "Common pointer errors (dangling pointer, uninitialized pointer, segfault)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like char* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 460,
+    "topic": "Pointers",
+    "subtopic": "sizeof with pointers",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a double?",
+    "answer": "double *ptr;",
+    "code": ""
+  },
+  {
+    "id": 461,
+    "topic": "Pointers",
+    "subtopic": "What is a pointer? Why use pointers?",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 30.",
+    "code": "int x = 30;\nint* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 462,
+    "topic": "Pointers",
+    "subtopic": "Pointer declaration and initialization",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 463,
+    "topic": "Pointers",
+    "subtopic": "The address-of operator &",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "char *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 464,
+    "topic": "Pointers",
+    "subtopic": "The dereference operator *",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or double array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 465,
+    "topic": "Pointers",
+    "subtopic": "Pointer arithmetic (increment, decrement)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like int* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 466,
+    "topic": "Pointers",
+    "subtopic": "Pointers and arrays (array name as pointer, traversing arrays with pointers)",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a float?",
+    "answer": "float *ptr;",
+    "code": ""
+  },
+  {
+    "id": 467,
+    "topic": "Pointers",
+    "subtopic": "Pointer to pointer",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 49.",
+    "code": "char x = 49;\nchar* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 468,
+    "topic": "Pointers",
+    "subtopic": "NULL pointer / nullptr",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 469,
+    "topic": "Pointers",
+    "subtopic": "Common pointer errors (dangling pointer, uninitialized pointer, segfault)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "int *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 470,
+    "topic": "Pointers",
+    "subtopic": "sizeof with pointers",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or float array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 471,
+    "topic": "Pointers",
+    "subtopic": "What is a pointer? Why use pointers?",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like char* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 472,
+    "topic": "Pointers",
+    "subtopic": "Pointer declaration and initialization",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a double?",
+    "answer": "double *ptr;",
+    "code": ""
+  },
+  {
+    "id": 473,
+    "topic": "Pointers",
+    "subtopic": "The address-of operator &",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 22.",
+    "code": "int x = 22;\nint* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 474,
+    "topic": "Pointers",
+    "subtopic": "The dereference operator *",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 475,
+    "topic": "Pointers",
+    "subtopic": "Pointer arithmetic (increment, decrement)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "char *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 476,
+    "topic": "Pointers",
+    "subtopic": "Pointers and arrays (array name as pointer, traversing arrays with pointers)",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or double array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 477,
+    "topic": "Pointers",
+    "subtopic": "Pointer to pointer",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like int* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 478,
+    "topic": "Pointers",
+    "subtopic": "NULL pointer / nullptr",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a float?",
+    "answer": "float *ptr;",
+    "code": ""
+  },
+  {
+    "id": 479,
+    "topic": "Pointers",
+    "subtopic": "Common pointer errors (dangling pointer, uninitialized pointer, segfault)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 13.",
+    "code": "char x = 13;\nchar* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 480,
+    "topic": "Pointers",
+    "subtopic": "sizeof with pointers",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 481,
+    "topic": "Pointers",
+    "subtopic": "What is a pointer? Why use pointers?",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "int *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 482,
+    "topic": "Pointers",
+    "subtopic": "Pointer declaration and initialization",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or float array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 483,
+    "topic": "Pointers",
+    "subtopic": "The address-of operator &",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like char* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 484,
+    "topic": "Pointers",
+    "subtopic": "The dereference operator *",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a double?",
+    "answer": "double *ptr;",
+    "code": ""
+  },
+  {
+    "id": 485,
+    "topic": "Pointers",
+    "subtopic": "Pointer arithmetic (increment, decrement)",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 43.",
+    "code": "int x = 43;\nint* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 486,
+    "topic": "Pointers",
+    "subtopic": "Pointers and arrays (array name as pointer, traversing arrays with pointers)",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 487,
+    "topic": "Pointers",
+    "subtopic": "Pointer to pointer",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "char *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 488,
+    "topic": "Pointers",
+    "subtopic": "NULL pointer / nullptr",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or double array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 489,
+    "topic": "Pointers",
+    "subtopic": "Common pointer errors (dangling pointer, uninitialized pointer, segfault)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like int* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 490,
+    "topic": "Pointers",
+    "subtopic": "sizeof with pointers",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a float?",
+    "answer": "float *ptr;",
+    "code": ""
+  },
+  {
+    "id": 491,
+    "topic": "Pointers",
+    "subtopic": "What is a pointer? Why use pointers?",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 48.",
+    "code": "char x = 48;\nchar* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 492,
+    "topic": "Pointers",
+    "subtopic": "Pointer declaration and initialization",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 493,
+    "topic": "Pointers",
+    "subtopic": "The address-of operator &",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "int *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 494,
+    "topic": "Pointers",
+    "subtopic": "The dereference operator *",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or float array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  },
+  {
+    "id": 495,
+    "topic": "Pointers",
+    "subtopic": "Pointer arithmetic (increment, decrement)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we need a specific type like char* for a pointer instead of a generic pointer?",
+    "answer": "To know how many bytes to read/write when dereferencing and for correct pointer arithmetic.",
+    "code": ""
+  },
+  {
+    "id": 496,
+    "topic": "Pointers",
+    "subtopic": "Pointers and arrays (array name as pointer, traversing arrays with pointers)",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a pointer to a double?",
+    "answer": "double *ptr;",
+    "code": ""
+  },
+  {
+    "id": 497,
+    "topic": "Pointers",
+    "subtopic": "Pointer to pointer",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "It will output 19.",
+    "code": "int x = 19;\nint* ptr = &x;\ncout << *ptr;"
+  },
+  {
+    "id": 498,
+    "topic": "Pointers",
+    "subtopic": "NULL pointer / nullptr",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "What is the difference between a pointer and a reference?",
+    "answer": "A pointer can be reassigned and can be null, while a reference must be initialized upon declaration and cannot be reassigned or be null.",
+    "code": ""
+  },
+  {
+    "id": 499,
+    "topic": "Pointers",
+    "subtopic": "Common pointer errors (dangling pointer, uninitialized pointer, segfault)",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Identify the error in this code.",
+    "answer": "The pointer is uninitialized (wild pointer). Dereferencing it leads to undefined behavior.",
+    "code": "char *ptr;\n*ptr = 10;"
+  },
+  {
+    "id": 500,
+    "topic": "Pointers",
+    "subtopic": "sizeof with pointers",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "You want to pass a large structure or double array to a function without copying it. What should you use?",
+    "answer": "You should pass it by pointer or reference.",
+    "code": ""
+  }
+]

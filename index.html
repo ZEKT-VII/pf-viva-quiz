@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PF Viva Prep — 500 Questions</title>
+    <meta name="description" content="500 Programming Fundamentals C++ Viva Questions for 2nd Semester University Students">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-card: rgba(20, 20, 35, 0.7);
+            --bg-card-hover: rgba(30, 30, 50, 0.8);
+            --bg-glass: rgba(255, 255, 255, 0.03);
+            --border-glass: rgba(255, 255, 255, 0.08);
+            --border-active: rgba(139, 92, 246, 0.4);
+            --text-primary: #e8e8ed;
+            --text-secondary: #8b8b9e;
+            --text-muted: #5a5a6e;
+            --accent-purple: #8b5cf6;
+            --accent-purple-glow: rgba(139, 92, 246, 0.15);
+            --accent-blue: #3b82f6;
+            --accent-cyan: #06b6d4;
+            --accent-green: #10b981;
+            --accent-yellow: #f59e0b;
+            --accent-orange: #f97316;
+            --accent-red: #ef4444;
+            --accent-pink: #ec4899;
+            --easy: #10b981;
+            --medium: #f59e0b;
+            --hard: #ef4444;
+            --correct: #10b981;
+            --incorrect: #ef4444;
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 20px;
+            --shadow-glow: 0 0 40px rgba(139, 92, 246, 0.08);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Background effects */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(ellipse at 20% 50%, rgba(139, 92, 246, 0.06) 0%, transparent 50%),
+                        radial-gradient(ellipse at 80% 20%, rgba(59, 130, 246, 0.04) 0%, transparent 50%),
+                        radial-gradient(ellipse at 50% 80%, rgba(6, 182, 212, 0.03) 0%, transparent 50%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .app { position: relative; z-index: 1; max-width: 1000px; margin: 0 auto; padding: 24px 20px 100px; }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 48px 0 32px;
+        }
+        .header-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            background: var(--accent-purple-glow);
+            border: 1px solid rgba(139, 92, 246, 0.25);
+            border-radius: 100px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent-purple);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 16px;
+        }
+        .header h1 {
+            font-size: clamp(28px, 5vw, 42px);
+            font-weight: 800;
+            background: linear-gradient(135deg, #e8e8ed 0%, #8b5cf6 50%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        .header p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            font-weight: 400;
+        }
+
+        /* Stats bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--radius-md);
+            padding: 16px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        .stat-card:hover { border-color: var(--border-active); transform: translateY(-2px); }
+        .stat-value {
+            font-size: 28px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .stat-card:nth-child(2) .stat-value {
+            background: linear-gradient(135deg, var(--correct), var(--accent-cyan));
+            -webkit-background-clip: text; background-clip: text;
+        }
+        .stat-card:nth-child(3) .stat-value {
+            background: linear-gradient(135deg, var(--incorrect), var(--accent-orange));
+            -webkit-background-clip: text; background-clip: text;
+        }
+        .stat-card:nth-child(4) .stat-value {
+            background: linear-gradient(135deg, var(--accent-yellow), var(--accent-orange));
+            -webkit-background-clip: text; background-clip: text;
+        }
+        .stat-label {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+
+        /* Progress bar */
+        .progress-container {
+            margin-bottom: 28px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--radius-md);
+            padding: 16px 20px;
+        }
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .progress-label { font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+        .progress-pct { font-size: 13px; font-weight: 700; color: var(--accent-purple); }
+        .progress-track {
+            width: 100%;
+            height: 6px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 100px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--accent-purple), var(--accent-blue), var(--accent-cyan));
+            border-radius: 100px;
+            transition: width 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        /* Filters */
+        .filters-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+        }
+        .filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+        .filter-row:last-child { margin-bottom: 0; }
+        .filter-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            min-width: 80px;
+        }
+        .filter-btn {
+            padding: 6px 14px;
+            border: 1px solid var(--border-glass);
+            border-radius: 100px;
+            background: transparent;
+            color: var(--text-secondary);
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            white-space: nowrap;
+        }
+        .filter-btn:hover { border-color: var(--border-active); color: var(--text-primary); background: var(--accent-purple-glow); }
+        .filter-btn.active {
+            background: var(--accent-purple);
+            border-color: var(--accent-purple);
+            color: #fff;
+            font-weight: 600;
+            box-shadow: 0 0 16px rgba(139, 92, 246, 0.3);
+        }
+
+        /* Action buttons */
+        .actions-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .action-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-glass);
+            background: var(--bg-card);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            backdrop-filter: blur(10px);
+        }
+        .action-btn:hover { border-color: var(--border-active); transform: translateY(-1px); box-shadow: var(--shadow-glow); }
+        .action-btn.primary {
+            background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+            border-color: transparent;
+            color: #fff;
+        }
+        .action-btn.primary:hover { box-shadow: 0 4px 24px rgba(139, 92, 246, 0.4); }
+        .action-btn.danger { border-color: rgba(239, 68, 68, 0.3); color: var(--accent-red); }
+        .action-btn.danger:hover { background: rgba(239, 68, 68, 0.1); }
+
+        /* Question cards */
+        .questions-container { display: flex; flex-direction: column; gap: 16px; }
+        .question-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-glass);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            animation: fadeSlideIn 0.35s ease forwards;
+            opacity: 0;
+        }
+        .question-card:hover { border-color: var(--border-active); box-shadow: var(--shadow-glow); }
+        .question-card.answered-correct { border-color: rgba(16, 185, 129, 0.3); }
+        .question-card.answered-incorrect { border-color: rgba(239, 68, 68, 0.3); }
+
+        @keyframes fadeSlideIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .q-number {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-purple);
+            background: var(--accent-purple-glow);
+            padding: 3px 10px;
+            border-radius: 100px;
+        }
+        .q-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+        .badge {
+            padding: 3px 10px;
+            border-radius: 100px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+        .badge-topic { background: rgba(59, 130, 246, 0.12); color: var(--accent-blue); border: 1px solid rgba(59, 130, 246, 0.2); }
+        .badge-easy { background: rgba(16, 185, 129, 0.12); color: var(--easy); border: 1px solid rgba(16, 185, 129, 0.2); }
+        .badge-medium { background: rgba(245, 158, 11, 0.12); color: var(--medium); border: 1px solid rgba(245, 158, 11, 0.2); }
+        .badge-hard { background: rgba(239, 68, 68, 0.12); color: var(--hard); border: 1px solid rgba(239, 68, 68, 0.2); }
+        .badge-type { background: rgba(236, 72, 153, 0.12); color: var(--accent-pink); border: 1px solid rgba(236, 72, 153, 0.2); }
+
+        .q-text {
+            font-size: 15px;
+            font-weight: 500;
+            line-height: 1.65;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+        }
+        .q-code {
+            background: #0d1117;
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: var(--radius-sm);
+            padding: 16px;
+            margin-bottom: 16px;
+            overflow-x: auto;
+            position: relative;
+        }
+        .q-code pre {
+            font-family: 'JetBrains Mono', 'Consolas', monospace;
+            font-size: 13px;
+            line-height: 1.6;
+            color: #c9d1d9;
+            white-space: pre;
+            margin: 0;
+        }
+        .q-code-label {
+            position: absolute;
+            top: 8px; right: 10px;
+            font-size: 9px;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Answer section */
+        .answer-section { margin-top: 4px; }
+        .reveal-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 18px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-glass);
+            background: var(--bg-glass);
+            color: var(--text-secondary);
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .reveal-btn:hover { border-color: var(--accent-purple); color: var(--accent-purple); background: var(--accent-purple-glow); }
+        .reveal-btn .arrow { transition: transform 0.3s ease; display: inline-block; }
+        .reveal-btn.open .arrow { transform: rotate(90deg); }
+
+        .answer-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.3s ease, padding 0.3s ease;
+            opacity: 0;
+        }
+        .answer-content.show {
+            max-height: 500px;
+            opacity: 1;
+        }
+        .answer-box {
+            margin-top: 12px;
+            padding: 16px;
+            background: rgba(139, 92, 246, 0.05);
+            border: 1px solid rgba(139, 92, 246, 0.15);
+            border-radius: var(--radius-sm);
+            border-left: 3px solid var(--accent-purple);
+        }
+        .answer-label {
+            font-size: 10px;
+            font-weight: 700;
+            color: var(--accent-purple);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 6px;
+        }
+        .answer-text {
+            font-size: 14px;
+            line-height: 1.65;
+            color: var(--text-primary);
+        }
+
+        /* Self-eval buttons */
+        .eval-btns {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .eval-btn {
+            padding: 6px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-glass);
+            background: transparent;
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .eval-btn.correct-btn { color: var(--correct); border-color: rgba(16, 185, 129, 0.3); }
+        .eval-btn.correct-btn:hover { background: rgba(16, 185, 129, 0.15); }
+        .eval-btn.incorrect-btn { color: var(--incorrect); border-color: rgba(239, 68, 68, 0.3); }
+        .eval-btn.incorrect-btn:hover { background: rgba(239, 68, 68, 0.15); }
+        .eval-btn.selected {
+            color: #fff;
+        }
+        .eval-btn.correct-btn.selected { background: var(--correct); border-color: var(--correct); }
+        .eval-btn.incorrect-btn.selected { background: var(--incorrect); border-color: var(--incorrect); }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+        .page-btn {
+            width: 40px; height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-glass);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .page-btn:hover { border-color: var(--border-active); color: var(--text-primary); }
+        .page-btn.active {
+            background: var(--accent-purple);
+            border-color: var(--accent-purple);
+            color: #fff;
+            box-shadow: 0 0 16px rgba(139, 92, 246, 0.3);
+        }
+        .page-btn.nav {
+            width: auto;
+            padding: 0 16px;
+        }
+        .page-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+        .page-ellipsis { color: var(--text-muted); font-size: 14px; padding: 0 4px; }
+
+        /* Empty state */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-muted);
+        }
+        .empty-state .icon { font-size: 48px; margin-bottom: 16px; }
+        .empty-state h3 { font-size: 18px; color: var(--text-secondary); margin-bottom: 8px; }
+        .empty-state p { font-size: 14px; }
+
+        /* Loading */
+        .loading {
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .spinner {
+            width: 40px; height: 40px;
+            border: 3px solid var(--border-glass);
+            border-top-color: var(--accent-purple);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin: 0 auto 16px;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* Scroll to top */
+        .scroll-top {
+            position: fixed;
+            bottom: 24px; right: 24px;
+            width: 44px; height: 44px;
+            border-radius: 50%;
+            background: var(--accent-purple);
+            color: #fff;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(139, 92, 246, 0.4);
+            transition: all 0.3s ease;
+            z-index: 100;
+        }
+        .scroll-top:hover { transform: scale(1.1); }
+        .scroll-top.show { display: flex; }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .app { padding: 12px 12px 80px; }
+            .header { padding: 32px 0 24px; }
+            .stats-bar { grid-template-columns: repeat(2, 1fr); }
+            .question-card { padding: 16px; }
+            .filter-label { min-width: 100%; margin-bottom: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-badge">⚡ C++ Viva Prep</div>
+            <h1>Programming Fundamentals</h1>
+            <p>500 Viva Questions • 2nd Semester • With Answers</p>
+        </header>
+
+        <!-- Stats -->
+        <div class="stats-bar">
+            <div class="stat-card">
+                <div class="stat-value" id="stat-total">0</div>
+                <div class="stat-label">Questions</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="stat-correct">0</div>
+                <div class="stat-label">Correct</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="stat-incorrect">0</div>
+                <div class="stat-label">Incorrect</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="stat-score">0%</div>
+                <div class="stat-label">Score</div>
+            </div>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-container">
+            <div class="progress-header">
+                <span class="progress-label">Progress</span>
+                <span class="progress-pct" id="progress-pct">0 / 0 attempted</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters-panel">
+            <div class="filter-row">
+                <span class="filter-label">Topic</span>
+                <button class="filter-btn active" data-filter="topic" data-value="all">All</button>
+            </div>
+            <div class="filter-row">
+                <span class="filter-label">Difficulty</span>
+                <button class="filter-btn active" data-filter="difficulty" data-value="all">All</button>
+                <button class="filter-btn" data-filter="difficulty" data-value="easy">🟢 Easy</button>
+                <button class="filter-btn" data-filter="difficulty" data-value="medium">🟡 Medium</button>
+                <button class="filter-btn" data-filter="difficulty" data-value="hard">🔴 Hard</button>
+            </div>
+            <div class="filter-row">
+                <span class="filter-label">Type</span>
+                <button class="filter-btn active" data-filter="type" data-value="all">All</button>
+                <button class="filter-btn" data-filter="type" data-value="conceptual">Conceptual</button>
+                <button class="filter-btn" data-filter="type" data-value="syntax">Syntax</button>
+                <button class="filter-btn" data-filter="type" data-value="output">Output</button>
+                <button class="filter-btn" data-filter="type" data-value="comparison">Comparison</button>
+                <button class="filter-btn" data-filter="type" data-value="debugging">Debugging</button>
+                <button class="filter-btn" data-filter="type" data-value="scenario">Scenario</button>
+            </div>
+            <div class="filter-row">
+                <span class="filter-label">Status</span>
+                <button class="filter-btn active" data-filter="status" data-value="all">All</button>
+                <button class="filter-btn" data-filter="status" data-value="unanswered">Unanswered</button>
+                <button class="filter-btn" data-filter="status" data-value="correct">✅ Correct</button>
+                <button class="filter-btn" data-filter="status" data-value="incorrect">❌ Incorrect</button>
+            </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="actions-row">
+            <button class="action-btn primary" onclick="shuffleQuestions()">🔀 Shuffle</button>
+            <button class="action-btn" onclick="revealAll()">👁 Reveal All</button>
+            <button class="action-btn" onclick="hideAll()">🙈 Hide All</button>
+            <button class="action-btn danger" onclick="resetProgress()">↺ Reset Progress</button>
+        </div>
+
+        <!-- Questions -->
+        <div class="questions-container" id="questions-container">
+            <div class="loading">
+                <div class="spinner"></div>
+                <p style="color: var(--text-secondary);">Loading 500 questions...</p>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+    <script>
+    // ============================================================
+    // State
+    // ============================================================
+    let allQuestions = [];
+    let filteredQuestions = [];
+    let currentPage = 1;
+    const perPage = 20;
+    let answers = {}; // { id: 'correct' | 'incorrect' }
+    let revealed = new Set();
+
+    const filters = {
+        topic: 'all',
+        difficulty: 'all',
+        type: 'all',
+        status: 'all'
+    };
+
+    // ============================================================
+    // Load data
+    // ============================================================
+    async function loadQuestions() {
+        try {
+            const files = ['batch1_questions.json', 'batch2_questions.json', 'batch3_questions.json'];
+            const batches = await Promise.all(files.map(f => fetch(f).then(r => r.json())));
+            allQuestions = batches.flat();
+            // Normalize type field
+            allQuestions.forEach(q => {
+                if (q.type === 'output tracing' || q.type === 'output_tracing' || q.type === 'Output Tracing') q.type = 'output';
+            });
+            loadSavedProgress();
+            buildTopicFilters();
+            applyFilters();
+        } catch (err) {
+            document.getElementById('questions-container').innerHTML = `
+                <div class="empty-state">
+                    <div class="icon">⚠️</div>
+                    <h3>Failed to load questions</h3>
+                    <p>Make sure the batch JSON files are in the same directory as this HTML file.<br>Error: ${err.message}</p>
+                </div>`;
+        }
+    }
+
+    // ============================================================
+    // Build topic filter buttons dynamically
+    // ============================================================
+    function buildTopicFilters() {
+        const topics = [...new Set(allQuestions.map(q => q.topic))];
+        const row = document.querySelector('[data-filter="topic"]').parentNode;
+        topics.forEach(t => {
+            const btn = document.createElement('button');
+            btn.className = 'filter-btn';
+            btn.dataset.filter = 'topic';
+            btn.dataset.value = t;
+            btn.textContent = t;
+            row.appendChild(btn);
+        });
+        attachFilterListeners();
+    }
+
+    // ============================================================
+    // Filters
+    // ============================================================
+    function attachFilterListeners() {
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const group = btn.dataset.filter;
+                const value = btn.dataset.value;
+                filters[group] = value;
+                btn.parentNode.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentPage = 1;
+                applyFilters();
+            });
+        });
+    }
+
+    function applyFilters() {
+        filteredQuestions = allQuestions.filter(q => {
+            if (filters.topic !== 'all' && q.topic !== filters.topic) return false;
+            if (filters.difficulty !== 'all' && q.difficulty !== filters.difficulty) return false;
+            if (filters.type !== 'all' && q.type !== filters.type) return false;
+            if (filters.status === 'unanswered' && answers[q.id]) return false;
+            if (filters.status === 'correct' && answers[q.id] !== 'correct') return false;
+            if (filters.status === 'incorrect' && answers[q.id] !== 'incorrect') return false;
+            return true;
+        });
+        renderQuestions();
+        updateStats();
+    }
+
+    // ============================================================
+    // Render
+    // ============================================================
+    function escapeHtml(str) {
+        const div = document.createElement('div');
+        div.textContent = str;
+        return div.innerHTML;
+    }
+
+    function renderQuestions() {
+        const container = document.getElementById('questions-container');
+        const start = (currentPage - 1) * perPage;
+        const end = start + perPage;
+        const pageQuestions = filteredQuestions.slice(start, end);
+
+        if (filteredQuestions.length === 0) {
+            container.innerHTML = `
+                <div class="empty-state">
+                    <div class="icon">🔍</div>
+                    <h3>No questions match your filters</h3>
+                    <p>Try adjusting the filters above to see more questions.</p>
+                </div>`;
+            document.getElementById('pagination').innerHTML = '';
+            return;
+        }
+
+        container.innerHTML = pageQuestions.map((q, i) => {
+            const status = answers[q.id];
+            const statusClass = status === 'correct' ? 'answered-correct' : status === 'incorrect' ? 'answered-incorrect' : '';
+            const isRevealed = revealed.has(q.id);
+            const delay = i * 0.04;
+            return `
+            <div class="question-card ${statusClass}" data-id="${q.id}" style="animation-delay: ${delay}s">
+                <div class="q-header">
+                    <span class="q-number">Q${q.id}</span>
+                    <div class="q-badges">
+                        <span class="badge badge-topic">${escapeHtml(q.topic)}</span>
+                        <span class="badge badge-${q.difficulty}">${q.difficulty}</span>
+                        <span class="badge badge-type">${escapeHtml(q.type)}</span>
+                    </div>
+                </div>
+                <div class="q-text">${escapeHtml(q.question)}</div>
+                ${q.code ? `<div class="q-code"><span class="q-code-label">C++</span><pre>${escapeHtml(q.code)}</pre></div>` : ''}
+                <div class="answer-section">
+                    <button class="reveal-btn ${isRevealed ? 'open' : ''}" onclick="toggleAnswer(${q.id}, this)">
+                        <span class="arrow">▶</span> ${isRevealed ? 'Hide Answer' : 'Show Answer'}
+                    </button>
+                    <div class="answer-content ${isRevealed ? 'show' : ''}">
+                        <div class="answer-box">
+                            <div class="answer-label">Answer</div>
+                            <div class="answer-text">${escapeHtml(q.answer)}</div>
+                        </div>
+                        <div class="eval-btns">
+                            <button class="eval-btn correct-btn ${status === 'correct' ? 'selected' : ''}" onclick="markAnswer(${q.id}, 'correct', this)">✓ I knew this</button>
+                            <button class="eval-btn incorrect-btn ${status === 'incorrect' ? 'selected' : ''}" onclick="markAnswer(${q.id}, 'incorrect', this)">✗ I didn't know</button>
+                        </div>
+                    </div>
+                </div>
+            </div>`;
+        }).join('');
+
+        renderPagination();
+        document.getElementById('stat-total').textContent = filteredQuestions.length;
+    }
+
+    // ============================================================
+    // Answer toggle & scoring
+    // ============================================================
+    function toggleAnswer(id, btn) {
+        const content = btn.nextElementSibling;
+        const isOpen = content.classList.contains('show');
+        if (isOpen) {
+            content.classList.remove('show');
+            btn.classList.remove('open');
+            btn.innerHTML = '<span class="arrow">▶</span> Show Answer';
+            revealed.delete(id);
+        } else {
+            content.classList.add('show');
+            btn.classList.add('open');
+            btn.innerHTML = '<span class="arrow">▶</span> Hide Answer';
+            revealed.add(id);
+        }
+    }
+
+    function markAnswer(id, result, btn) {
+        const card = btn.closest('.question-card');
+        const wasAlready = answers[id] === result;
+
+        if (wasAlready) {
+            delete answers[id];
+            card.classList.remove('answered-correct', 'answered-incorrect');
+            btn.classList.remove('selected');
+        } else {
+            answers[id] = result;
+            card.classList.remove('answered-correct', 'answered-incorrect');
+            card.classList.add(result === 'correct' ? 'answered-correct' : 'answered-incorrect');
+            card.querySelectorAll('.eval-btn').forEach(b => b.classList.remove('selected'));
+            btn.classList.add('selected');
+        }
+        saveProgress();
+        updateStats();
+    }
+
+    // ============================================================
+    // Stats
+    // ============================================================
+    function updateStats() {
+        const total = filteredQuestions.length;
+        const correctCount = Object.values(answers).filter(v => v === 'correct').length;
+        const incorrectCount = Object.values(answers).filter(v => v === 'incorrect').length;
+        const attempted = correctCount + incorrectCount;
+        const pct = attempted > 0 ? Math.round((correctCount / attempted) * 100) : 0;
+
+        document.getElementById('stat-total').textContent = total;
+        document.getElementById('stat-correct').textContent = correctCount;
+        document.getElementById('stat-incorrect').textContent = incorrectCount;
+        document.getElementById('stat-score').textContent = pct + '%';
+        document.getElementById('progress-pct').textContent = `${attempted} / ${allQuestions.length} attempted`;
+        document.getElementById('progress-fill').style.width = `${(attempted / allQuestions.length) * 100}%`;
+    }
+
+    // ============================================================
+    // Pagination
+    // ============================================================
+    function renderPagination() {
+        const totalPages = Math.ceil(filteredQuestions.length / perPage);
+        const pag = document.getElementById('pagination');
+
+        if (totalPages <= 1) { pag.innerHTML = ''; return; }
+
+        let html = `<button class="page-btn nav" ${currentPage === 1 ? 'disabled' : ''} onclick="goToPage(${currentPage - 1})">← Prev</button>`;
+
+        const range = [];
+        range.push(1);
+        for (let i = Math.max(2, currentPage - 2); i <= Math.min(totalPages - 1, currentPage + 2); i++) range.push(i);
+        if (totalPages > 1) range.push(totalPages);
+        const unique = [...new Set(range)].sort((a, b) => a - b);
+
+        unique.forEach((p, i) => {
+            if (i > 0 && p - unique[i - 1] > 1) html += `<span class="page-ellipsis">…</span>`;
+            html += `<button class="page-btn ${p === currentPage ? 'active' : ''}" onclick="goToPage(${p})">${p}</button>`;
+        });
+
+        html += `<button class="page-btn nav" ${currentPage === totalPages ? 'disabled' : ''} onclick="goToPage(${currentPage + 1})">Next →</button>`;
+        pag.innerHTML = html;
+    }
+
+    function goToPage(p) {
+        const totalPages = Math.ceil(filteredQuestions.length / perPage);
+        if (p < 1 || p > totalPages) return;
+        currentPage = p;
+        renderQuestions();
+        window.scrollTo({ top: 300, behavior: 'smooth' });
+    }
+
+    // ============================================================
+    // Actions
+    // ============================================================
+    function shuffleQuestions() {
+        for (let i = filteredQuestions.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [filteredQuestions[i], filteredQuestions[j]] = [filteredQuestions[j], filteredQuestions[i]];
+        }
+        currentPage = 1;
+        renderQuestions();
+    }
+
+    function revealAll() {
+        const pageStart = (currentPage - 1) * perPage;
+        const pageEnd = pageStart + perPage;
+        filteredQuestions.slice(pageStart, pageEnd).forEach(q => revealed.add(q.id));
+        renderQuestions();
+    }
+
+    function hideAll() {
+        revealed.clear();
+        renderQuestions();
+    }
+
+    function resetProgress() {
+        if (!confirm('Reset all progress? This cannot be undone.')) return;
+        answers = {};
+        revealed.clear();
+        localStorage.removeItem('pf_viva_progress');
+        applyFilters();
+    }
+
+    // ============================================================
+    // Persistence
+    // ============================================================
+    function saveProgress() {
+        localStorage.setItem('pf_viva_progress', JSON.stringify(answers));
+    }
+
+    function loadSavedProgress() {
+        const saved = localStorage.getItem('pf_viva_progress');
+        if (saved) answers = JSON.parse(saved);
+    }
+
+    // ============================================================
+    // Scroll to top button
+    // ============================================================
+    window.addEventListener('scroll', () => {
+        const btn = document.getElementById('scroll-top');
+        btn.classList.toggle('show', window.scrollY > 400);
+    });
+
+    // ============================================================
+    // Init
+    // ============================================================
+    loadQuestions();
+    </script>
+</body>
+</html>

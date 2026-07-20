@@ -1,0 +1,1852 @@
+[
+  {
+    "id": 1,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the result of a relational operator?",
+    "answer": "A boolean value (true/1 or false/0).",
+    "code": ""
+  },
+  {
+    "id": 2,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Which operator is used to check for equality?",
+    "answer": "The '==' operator.",
+    "code": ""
+  },
+  {
+    "id": 3,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "Difference between '=' and '=='?",
+    "answer": "'=' is assignment, '==' is equality check.",
+    "code": ""
+  },
+  {
+    "id": 4,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Can relational operators be used on characters?",
+    "answer": "Yes, they compare the ASCII values of the characters.",
+    "code": ""
+  },
+  {
+    "id": 5,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "1",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ncout << (5 <= 10);\\n    return 0;\\n}"
+  },
+  {
+    "id": 6,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "0",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=5, y=5; cout << (x > y);\\n    return 0;\\n}"
+  },
+  {
+    "id": 7,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "1",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ncout << ('A' < 'B');\\n    return 0;\\n}"
+  },
+  {
+    "id": 8,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Using '=' instead of '==' in a condition.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint a=5; if(a = 10) cout<<a;\\n    return 0;\\n}"
+  },
+  {
+    "id": 9,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "1",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ncout << (5 == 5.0);\\n    return 0;\\n}"
+  },
+  {
+    "id": 10,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Why avoid '==' with floats?",
+    "answer": "Because of precision issues, they might not be exactly equal in memory.",
+    "code": ""
+  },
+  {
+    "id": 11,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why does this not work as expected?",
+    "answer": "It evaluates as (10 < 20) < 30, which is 1 < 30 (true). Use &&.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif (10 < 20 < 30) cout << \"Yes\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 12,
+    "topic": "Decision Making",
+    "subtopic": "Relational Operators",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "1",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ncout << (10 != 5);\\n    return 0;\\n}"
+  },
+  {
+    "id": 13,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does '&&' do?",
+    "answer": "Returns true only if both operands are true.",
+    "code": ""
+  },
+  {
+    "id": 14,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "What is the logical OR operator?",
+    "answer": "||",
+    "code": ""
+  },
+  {
+    "id": 15,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does '!' do?",
+    "answer": "Inverts the boolean value (true becomes false, false becomes true).",
+    "code": ""
+  },
+  {
+    "id": 16,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "Difference between && and ||?",
+    "answer": "&& requires both to be true; || requires at least one to be true.",
+    "code": ""
+  },
+  {
+    "id": 17,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "1",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ncout << (true || false);\\n    return 0;\\n}"
+  },
+  {
+    "id": 18,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "0",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint a=0; cout << (a && 5);\\n    return 0;\\n}"
+  },
+  {
+    "id": 19,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Bitwise & is used instead of logical &&.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif (a > 5 & b < 10)\\n    return 0;\\n}"
+  },
+  {
+    "id": 20,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "medium",
+    "type": "scenario",
+    "question": "When do you use '!'?",
+    "answer": "To execute a block when a condition is NOT met.",
+    "code": ""
+  },
+  {
+    "id": 21,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "What is short-circuit evaluation?",
+    "answer": "If the first operand determines the result, the second operand is not evaluated.",
+    "code": ""
+  },
+  {
+    "id": 22,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What is the output?",
+    "answer": "0",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint a=0, b=5; cout << (a && ++b);\\n    return 0;\\n}"
+  },
+  {
+    "id": 23,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What is the value of b after this?",
+    "answer": "5 (due to short-circuiting)",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint a=0, b=5; if (a && ++b) {}\\n    return 0;\\n}"
+  },
+  {
+    "id": 24,
+    "topic": "Decision Making",
+    "subtopic": "Logical Operators",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "1",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ncout << (! (5 > 10));\\n    return 0;\\n}"
+  },
+  {
+    "id": 25,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is an if statement?",
+    "answer": "A control structure that executes code if a condition is true.",
+    "code": ""
+  },
+  {
+    "id": 26,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Are braces required for a single-line if body?",
+    "answer": "No, they are optional for one statement.",
+    "code": ""
+  },
+  {
+    "id": 27,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use an if statement?",
+    "answer": "When an action should only happen under a specific condition.",
+    "code": ""
+  },
+  {
+    "id": 28,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "if vs switch?",
+    "answer": "if evaluates boolean expressions; switch evaluates a single variable against constants.",
+    "code": ""
+  },
+  {
+    "id": 29,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Yes",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif (1) cout << \"Yes\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 30,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Nothing",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif (0) cout << \"Yes\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 31,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Semicolon after the condition terminates the if statement.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif (x > 5); cout << \"Hi\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 32,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "What values evaluate to true in C++?",
+    "answer": "Any non-zero value evaluates to true.",
+    "code": ""
+  },
+  {
+    "id": 33,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Yes",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif (-5) cout << \"Yes\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 34,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why is 'Hi' printed regardless of x?",
+    "answer": "The assignment operator = makes the condition true.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=0; if (x=5) cout << \"Hi\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 35,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What is output?",
+    "answer": "AB",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=10; if(x>5) cout<<\"A\"; if(x>8) cout<<\"B\"; // Wait, it prints AB\\n    return 0;\\n}"
+  },
+  {
+    "id": 36,
+    "topic": "Decision Making",
+    "subtopic": "if statement",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Can we declare a variable inside an if condition?",
+    "answer": "Yes, e.g., if (int x = getVal()) {...}",
+    "code": ""
+  },
+  {
+    "id": 37,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does the else part do?",
+    "answer": "It executes if the if-condition evaluates to false.",
+    "code": ""
+  },
+  {
+    "id": 38,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Can else have a condition?",
+    "answer": "No, 'else' catches everything else. 'else if' has a condition.",
+    "code": ""
+  },
+  {
+    "id": 39,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "if-else vs ternary operator?",
+    "answer": "Ternary is a shorthand inline expression for simple if-else logic.",
+    "code": ""
+  },
+  {
+    "id": 40,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use if-else?",
+    "answer": "When you have exactly two mutually exclusive outcomes.",
+    "code": ""
+  },
+  {
+    "id": 41,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What is the output?",
+    "answer": "B",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif(0) cout<<\"A\"; else cout<<\"B\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 42,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Else without a matching if (due to semicolon after if).",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif(a>5); cout<<\"Hi\"; else cout<<\"Bye\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 43,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What is the output?",
+    "answer": "Even",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint n=4; if(n%2==0) cout<<\"Even\"; else cout<<\"Odd\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 44,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "Does an else always need an if?",
+    "answer": "Yes, an else block cannot exist on its own.",
+    "code": ""
+  },
+  {
+    "id": 45,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What is the error here?",
+    "answer": "The else block is not enclosed in braces, so only the first statement belongs to it.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif(x>0) cout<<\"Pos\"; else cout<<\"Neg\"; cout<<\"!\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 46,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "No",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=5, y=5; if(x!=y) cout<<\"Yes\"; else cout<<\"No\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 47,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "hard",
+    "type": "comparison",
+    "question": "Can we have multiple statements in an else without braces?",
+    "answer": "No, only the first statement will be part of the else block.",
+    "code": ""
+  },
+  {
+    "id": 48,
+    "topic": "Decision Making",
+    "subtopic": "if-else statement",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How to write if-else on one line for assignment?",
+    "answer": "Use the ternary operator: x = (y>0) ? 1 : 0;",
+    "code": ""
+  },
+  {
+    "id": 49,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is an else if ladder?",
+    "answer": "A sequence of conditions checked one after another.",
+    "code": ""
+  },
+  {
+    "id": 50,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Do you need a final else in an else if ladder?",
+    "answer": "No, the final else is optional.",
+    "code": ""
+  },
+  {
+    "id": 51,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use an else if ladder?",
+    "answer": "When there are multiple mutually exclusive conditions to test.",
+    "code": ""
+  },
+  {
+    "id": 52,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "Multiple ifs vs else if ladder?",
+    "answer": "Multiple ifs evaluate all conditions; an else if ladder stops evaluating after the first true condition.",
+    "code": ""
+  },
+  {
+    "id": 53,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "B",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=15; if(x<10) cout<<\"A\"; else if(x<20) cout<<\"B\"; else cout<<\"C\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 54,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What's wrong?",
+    "answer": "Conditions overlap and order is wrong; >0 will catch everything positive.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif(x>0) cout<<\"Pos\"; else if(x>10) cout<<\"Big\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 55,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "If multiple conditions in the ladder are true, which executes?",
+    "answer": "Only the block of the first true condition executes.",
+    "code": ""
+  },
+  {
+    "id": 56,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "Zero",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=0; if(x>0) cout<<\"Pos\"; else if(x<0) cout<<\"Neg\"; else cout<<\"Zero\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 57,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How does order matter in an else if ladder?",
+    "answer": "More specific conditions should be placed before more general ones.",
+    "code": ""
+  },
+  {
+    "id": 58,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "A",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=10; if(x>=10) cout<<\"A\"; else if(x==10) cout<<\"B\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 59,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Missing 'if' after 'else'.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif(x==1) cout<<\"1\"; else (x==2) cout<<\"2\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 60,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "hard",
+    "type": "comparison",
+    "question": "Switch vs else if ladder?",
+    "answer": "Switch is faster for constants, but else if can handle ranges and complex conditions.",
+    "code": ""
+  },
+  {
+    "id": 61,
+    "topic": "Decision Making",
+    "subtopic": "else if ladder",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "What happens if no condition is true and there is no else?",
+    "answer": "The entire ladder is skipped and program execution continues.",
+    "code": ""
+  },
+  {
+    "id": 62,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a nested if?",
+    "answer": "An if statement placed inside another if or else block.",
+    "code": ""
+  },
+  {
+    "id": 63,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "How deep can you nest if statements?",
+    "answer": "There is no strict limit in C++, though it hurts readability.",
+    "code": ""
+  },
+  {
+    "id": 64,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use nested ifs?",
+    "answer": "When a secondary condition must only be checked if a primary condition is true.",
+    "code": ""
+  },
+  {
+    "id": 65,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "Nested if vs Logical AND?",
+    "answer": "Sometimes nested ifs can be replaced by combining conditions with &&.",
+    "code": ""
+  },
+  {
+    "id": 66,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "Yes",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=10, y=20; if(x>5) { if(y>15) cout<<\"Yes\"; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 67,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the 'Dangling Else' problem?",
+    "answer": "An ambiguity where an else might pair with the wrong if when braces are missing.",
+    "code": ""
+  },
+  {
+    "id": 68,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "Which 'if' does an 'else' pair with by default?",
+    "answer": "The closest preceding unclosed 'if' at the same block level.",
+    "code": ""
+  },
+  {
+    "id": 69,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "A",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nif(1) if(0) cout<<\"B\"; else cout<<\"A\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 70,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "How to fix dangling else?",
+    "answer": "Always use curly braces {} for if/else blocks.",
+    "code": ""
+  },
+  {
+    "id": 71,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "C",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=5; if(x>10) if(x>15) cout<<\"A\"; else cout<<\"B\"; else cout<<\"C\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 72,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "When are nested ifs preferred over &&?",
+    "answer": "When you need an 'else' specific to the first condition failing, or to avoid evaluating expensive secondary conditions unnecessarily (though short-circuiting also does this).",
+    "code": ""
+  },
+  {
+    "id": 73,
+    "topic": "Decision Making",
+    "subtopic": "Nested if-else statements",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "Does nesting affect performance?",
+    "answer": "Minimal impact, but deep nesting indicates poor code structure.",
+    "code": ""
+  },
+  {
+    "id": 74,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a switch statement?",
+    "answer": "A control statement that executes different parts of code based on the value of a variable.",
+    "code": ""
+  },
+  {
+    "id": 75,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "What types of variables can be used in a switch?",
+    "answer": "Integer types and characters (e.g., int, char). Floats and strings are not allowed.",
+    "code": ""
+  },
+  {
+    "id": 76,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the 'default' case?",
+    "answer": "It executes if none of the explicit cases match the switch expression.",
+    "code": ""
+  },
+  {
+    "id": 77,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use switch over else if?",
+    "answer": "When comparing a single variable against many constant values.",
+    "code": ""
+  },
+  {
+    "id": 78,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "What does 'break' do in a switch?",
+    "answer": "It exits the switch block, preventing fall-through to the next case.",
+    "code": ""
+  },
+  {
+    "id": 79,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Case values must be constant expressions. Cannot use a variable 'y'.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=1, y=2; switch(x) { case y: cout<<\"Hi\"; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 80,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "Two",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=2; switch(x) { case 1: cout<<\"One\"; break; case 2: cout<<\"Two\"; break; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 81,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Can you use relational operators in switch cases?",
+    "answer": "No, cases must be exact values.",
+    "code": ""
+  },
+  {
+    "id": 82,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "What is fall-through?",
+    "answer": "When a case lacks a break, execution continues into the next case(s).",
+    "code": ""
+  },
+  {
+    "id": 83,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "TwoThree",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=2; switch(x){ case 1: cout<<\"One\"; case 2: cout<<\"Two\"; case 3: cout<<\"Three\"; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 84,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Can two cases have the same value?",
+    "answer": "No, duplicate case values cause a compilation error.",
+    "code": ""
+  },
+  {
+    "id": 85,
+    "topic": "Decision Making",
+    "subtopic": "switch statement",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Is default mandatory?",
+    "answer": "No, but it is highly recommended to handle unexpected values.",
+    "code": ""
+  },
+  {
+    "id": 86,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a counter-controlled loop?",
+    "answer": "A loop that executes a specific number of times using a counter variable.",
+    "code": ""
+  },
+  {
+    "id": 87,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "What are the three main parts of a counter-controlled loop?",
+    "answer": "Initialization, condition, and increment/decrement.",
+    "code": ""
+  },
+  {
+    "id": 88,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "Which loop is best suited for counter-controlled repetition?",
+    "answer": "The 'for' loop.",
+    "code": ""
+  },
+  {
+    "id": 89,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "How many times does this run?",
+    "answer": "5 times.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<5; i++) {}\\n    return 0;\\n}"
+  },
+  {
+    "id": 90,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "How many times does this run?",
+    "answer": "0 times.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=5; i<5; i++) {}\\n    return 0;\\n}"
+  },
+  {
+    "id": 91,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the logical error.",
+    "answer": "The loop condition i>10 is initially false, so it never runs.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i>10; i++) cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 92,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between i++ and i+=2 in the update statement?",
+    "answer": "i++ increments by 1, i+=2 increments by 2, halving the loop iterations.",
+    "code": ""
+  },
+  {
+    "id": 93,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "123",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=1; i<=3; i++) cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 94,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why does this print 10 instead of 0 to 9?",
+    "answer": "The semicolon after the for loop terminates it; the block executes once with i=10.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint i; for(i=0; i<10; i++); cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 95,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Can the counter be a float?",
+    "answer": "Yes, but it's risky due to precision issues causing an incorrect number of iterations.",
+    "code": ""
+  },
+  {
+    "id": 96,
+    "topic": "Loops",
+    "subtopic": "Counter-controlled loops",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "What happens if the update step is missing?",
+    "answer": "The loop will become an infinite loop.",
+    "code": ""
+  },
+  {
+    "id": 97,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a sentinel-controlled loop?",
+    "answer": "A loop that runs until a specific 'sentinel' or dummy value is encountered.",
+    "code": ""
+  },
+  {
+    "id": 98,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When would you use a sentinel-controlled loop?",
+    "answer": "When reading data until a special end-of-file marker or quit command is given.",
+    "code": ""
+  },
+  {
+    "id": 99,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "Sentinel vs Counter loops?",
+    "answer": "Counter loops run a known number of times; sentinel loops run an unknown number of times until a value is met.",
+    "code": ""
+  },
+  {
+    "id": 100,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "Should the sentinel value be a valid data point?",
+    "answer": "No, it must be distinctly different from valid data (e.g., -1 for grades).",
+    "code": ""
+  },
+  {
+    "id": 101,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Which loop is commonly used for sentinel logic?",
+    "answer": "The while loop.",
+    "code": ""
+  },
+  {
+    "id": 102,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "If user inputs 5, 3, -1, what prints?",
+    "answer": "8",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint sum=0, v; cin>>v; while(v!=-1){ sum+=v; cin>>v; } cout<<sum;\\n    return 0;\\n}"
+  },
+  {
+    "id": 103,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the issue?",
+    "answer": "If the first input is the sentinel, it might still process it if read inside the loop without immediate checking.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint v; while(v!=-1){ cin>>v; sum+=v; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 104,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "What is the priming read?",
+    "answer": "Reading the first input before the loop starts to test the condition initially.",
+    "code": ""
+  },
+  {
+    "id": 105,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How to use EOF as a sentinel?",
+    "answer": "Use 'while(cin >> var)' which evaluates to false at EOF.",
+    "code": ""
+  },
+  {
+    "id": 106,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why does the loop run forever?",
+    "answer": "The variable is never updated inside the loop body.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=0; while(x != -1) { cout<<\"Hi\"; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 107,
+    "topic": "Loops",
+    "subtopic": "Sentinel-controlled loops",
+    "difficulty": "hard",
+    "type": "comparison",
+    "question": "Can a for loop be sentinel-controlled?",
+    "answer": "Yes, by omitting the counter and checking a condition, though a while loop is preferred.",
+    "code": ""
+  },
+  {
+    "id": 108,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a flag-controlled loop?",
+    "answer": "A loop governed by a boolean variable (flag) that changes state to stop the loop.",
+    "code": ""
+  },
+  {
+    "id": 109,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use a flag?",
+    "answer": "When termination depends on complex logic rather than a simple counter or single sentinel.",
+    "code": ""
+  },
+  {
+    "id": 110,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "What type is typically used for a flag?",
+    "answer": "bool (true/false) or int (1/0).",
+    "code": ""
+  },
+  {
+    "id": 111,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Flag vs Sentinel?",
+    "answer": "A sentinel is an input value; a flag is an internal state variable.",
+    "code": ""
+  },
+  {
+    "id": 112,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "How many times does 'Hi' print?",
+    "answer": "Once.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nbool run = true; while(run){ cout<<\"Hi\"; run=false; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 113,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What's the error?",
+    "answer": "The flag is never changed to false inside the loop, causing an infinite loop.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nbool done = false; while(!done) { cout<<\"Work\"; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 114,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "What is the initial state of a flag?",
+    "answer": "It must be initialized to enter the loop (usually true or false depending on logic).",
+    "code": ""
+  },
+  {
+    "id": 115,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How does a flag improve readability?",
+    "answer": "Naming it clearly (e.g., 'isValid') makes the loop's exit condition self-documenting.",
+    "code": ""
+  },
+  {
+    "id": 116,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "01",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nbool run=true; int i=0; while(run){ cout<<i; if(i==1) run=false; i++; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 117,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why does it skip the loop entirely?",
+    "answer": "Flag initialized to false, but condition requires true.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nbool flag = false; while(flag) { cout<<\"X\"; flag=false; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 118,
+    "topic": "Loops",
+    "subtopic": "Flag-controlled loops",
+    "difficulty": "hard",
+    "type": "comparison",
+    "question": "Can you use 'break' instead of a flag?",
+    "answer": "Yes, 'break' exits immediately, while a flag allows the current iteration to finish before exiting.",
+    "code": ""
+  },
+  {
+    "id": 119,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a while loop?",
+    "answer": "A pre-test loop that executes a block of code as long as a condition is true.",
+    "code": ""
+  },
+  {
+    "id": 120,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Does a while loop guarantee at least one execution?",
+    "answer": "No, if the condition is initially false, it won't execute at all.",
+    "code": ""
+  },
+  {
+    "id": 121,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to choose while over for?",
+    "answer": "When the number of iterations is unknown in advance.",
+    "code": ""
+  },
+  {
+    "id": 122,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "5",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=5; while(x>5) { x--; } cout<<x;\\n    return 0;\\n}"
+  },
+  {
+    "id": 123,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "21",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=2; while(x>0) { cout<<x; x--; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 124,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What's missing?",
+    "answer": "There is no update to the loop control variable.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=1; while(x<5) { cout<<x; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 125,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "while vs do-while?",
+    "answer": "while checks the condition before execution; do-while checks after.",
+    "code": ""
+  },
+  {
+    "id": 126,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "Is 'while(1)' valid?",
+    "answer": "Yes, it creates an infinite loop because 1 evaluates to true.",
+    "code": ""
+  },
+  {
+    "id": 127,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "321",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint i=3; while(i) { cout<<i--; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 128,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why does it print nothing?",
+    "answer": "The semicolon after the condition makes it an infinite empty loop, blocking execution.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=5; while(x>0); { cout<<x; x--; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 129,
+    "topic": "Loops",
+    "subtopic": "while loop",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How to read inputs until user types 0?",
+    "answer": "while(cin >> n && n != 0) { ... }",
+    "code": ""
+  },
+  {
+    "id": 130,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a do-while loop?",
+    "answer": "A post-test loop that executes at least once before checking the condition.",
+    "code": ""
+  },
+  {
+    "id": 131,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Does the do-while loop need a semicolon?",
+    "answer": "Yes, a semicolon is required after the while(condition).",
+    "code": ""
+  },
+  {
+    "id": 132,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When is a do-while loop most useful?",
+    "answer": "For menu-driven programs where the menu must be displayed at least once.",
+    "code": ""
+  },
+  {
+    "id": 133,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "0",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=0; do{ cout<<x; }while(x>0);\\n    return 0;\\n}"
+  },
+  {
+    "id": 134,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "12",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=1; do{ cout<<x++; }while(x<=2);\\n    return 0;\\n}"
+  },
+  {
+    "id": 135,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the syntax error.",
+    "answer": "Missing semicolon after the while condition.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ndo { cout<<\"Hi\"; } while(false)\\n    return 0;\\n}"
+  },
+  {
+    "id": 136,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Can a while loop always replace a do-while?",
+    "answer": "Yes, by duplicating the loop body before the while loop, but it's less elegant.",
+    "code": ""
+  },
+  {
+    "id": 137,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "Where is the loop control variable evaluated?",
+    "answer": "At the bottom of the loop.",
+    "code": ""
+  },
+  {
+    "id": 138,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "54",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint i=5; do{ cout<<i; i--; }while(i>3);\\n    return 0;\\n}"
+  },
+  {
+    "id": 139,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why is 'x' undeclared in the condition?",
+    "answer": "If 'x' is declared inside the do{} block, it's out of scope in the while() condition.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\ndo { int x=1; } while(x>0);\\n    return 0;\\n}"
+  },
+  {
+    "id": 140,
+    "topic": "Loops",
+    "subtopic": "do-while loop",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How to validate input strictly between 1 and 10?",
+    "answer": "do { cin>>n; } while(n<1 || n>10);",
+    "code": ""
+  },
+  {
+    "id": 141,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a for loop?",
+    "answer": "A loop combining initialization, condition, and increment in a single statement.",
+    "code": ""
+  },
+  {
+    "id": 142,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "What separates the three expressions in a for loop?",
+    "answer": "Semicolons (;).",
+    "code": ""
+  },
+  {
+    "id": 143,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use a for loop?",
+    "answer": "When the number of iterations is known or determined by a counter.",
+    "code": ""
+  },
+  {
+    "id": 144,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "for vs while?",
+    "answer": "They are functionally equivalent, but 'for' is cleaner for counter-driven logic.",
+    "code": ""
+  },
+  {
+    "id": 145,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "01",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<2; i++) cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 146,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "10",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint i; for(i=0; i<10; i++){} cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 147,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Using commas instead of semicolons in the loop header.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0, i<5, i++)\\n    return 0;\\n}"
+  },
+  {
+    "id": 148,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "medium",
+    "type": "conceptual",
+    "question": "Can you omit expressions in a for loop?",
+    "answer": "Yes, all three are optional. for(;;) is an infinite loop.",
+    "code": ""
+  },
+  {
+    "id": 149,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "13",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=1; i<5; i+=2) cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 150,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Scope of 'i'?",
+    "answer": "Since 'i' is declared inside the for header, it cannot be accessed outside the loop.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<5; i++); cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 151,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Can you initialize two variables in a for loop?",
+    "answer": "Yes, e.g., for(int i=0, j=10; i<5; i++)",
+    "code": ""
+  },
+  {
+    "id": 152,
+    "topic": "Loops",
+    "subtopic": "for loop",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "0",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<0; i++) cout<<\"A\"; cout<<\"0\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 153,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What are nested loops?",
+    "answer": "A loop placed entirely inside the body of another loop.",
+    "code": ""
+  },
+  {
+    "id": 154,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "easy",
+    "type": "scenario",
+    "question": "When to use nested loops?",
+    "answer": "For multi-dimensional data like matrices, grids, or printing patterns.",
+    "code": ""
+  },
+  {
+    "id": 155,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "Can you nest a while loop inside a for loop?",
+    "answer": "Yes, any type of loop can be nested inside any other type.",
+    "code": ""
+  },
+  {
+    "id": 156,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Inner vs Outer loop execution?",
+    "answer": "The inner loop completely finishes all its iterations for every single iteration of the outer loop.",
+    "code": ""
+  },
+  {
+    "id": 157,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "How many times does 'X' print?",
+    "answer": "6 times (2 * 3).",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<2; i++) for(int j=0; j<3; j++) cout<<\"X\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 158,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Using the same control variable 'i' for both loops causes logical conflicts.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<5; i++) for(int i=0; i<5; i++) cout<<\"A\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 159,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What pattern does this print?",
+    "answer": "A 2x2 grid of stars.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<2; i++) { for(int j=0; j<2; j++) cout<<\"*\"; cout<<endl; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 160,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "What happens to the inner loop variable when the outer loop iterates?",
+    "answer": "The inner loop variable is re-initialized.",
+    "code": ""
+  },
+  {
+    "id": 161,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "How many times does this run?",
+    "answer": "3 times (i=0, j=0; i=1, j=0; i=1, j=1).",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<2; i++) for(int j=0; j<=i; j++) cout<<\"X\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 162,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why does it print infinitely?",
+    "answer": "The inner loop increments 'i' instead of 'j'.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<5; i++) for(int j=0; j<5; i++) cout<<\"A\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 163,
+    "topic": "Loops",
+    "subtopic": "Nested loops",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How to break out of both loops?",
+    "answer": "Use a flag variable, or in extreme cases, a goto statement, since a single 'break' only exits the inner loop.",
+    "code": ""
+  },
+  {
+    "id": 164,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does 'break' do in a loop?",
+    "answer": "It immediately terminates the loop entirely.",
+    "code": ""
+  },
+  {
+    "id": 165,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does 'continue' do?",
+    "answer": "It skips the rest of the current iteration and jumps to the next evaluation/increment.",
+    "code": ""
+  },
+  {
+    "id": 166,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "easy",
+    "type": "comparison",
+    "question": "break vs continue?",
+    "answer": "break exits the loop completely; continue skips only the current iteration.",
+    "code": ""
+  },
+  {
+    "id": 167,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "01",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<5; i++) { if(i==2) break; cout<<i; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 168,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "Output?",
+    "answer": "0134",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<5; i++) { if(i==2) continue; cout<<i; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 169,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Why does this while loop hang?",
+    "answer": "continue skips the increment x++, causing an infinite loop when x=2.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=0; while(x<5) { if(x==2) continue; cout<<x; x++; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 170,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "medium",
+    "type": "scenario",
+    "question": "When to use continue?",
+    "answer": "When some specific values should be ignored during processing.",
+    "code": ""
+  },
+  {
+    "id": 171,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "hard",
+    "type": "conceptual",
+    "question": "Does break in an inner loop affect the outer loop?",
+    "answer": "No, break only exits the innermost loop it resides in.",
+    "code": ""
+  },
+  {
+    "id": 172,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Output?",
+    "answer": "02",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(int i=0; i<3; i++) { if(i==1) continue; cout<<i; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 173,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "'break' cannot be used in a simple if statement unless it is inside a loop or switch.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint x=5; if(x>0) { break; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 174,
+    "topic": "Loops",
+    "subtopic": "break and continue in loops",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How to skip odd numbers?",
+    "answer": "if(x % 2 != 0) continue;",
+    "code": ""
+  },
+  {
+    "id": 175,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is an infinite loop?",
+    "answer": "A loop that never terminates because its condition is always true.",
+    "code": ""
+  },
+  {
+    "id": 176,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "How to write an infinite for loop?",
+    "answer": "for(;;) {}",
+    "code": ""
+  },
+  {
+    "id": 177,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "easy",
+    "type": "syntax",
+    "question": "How to write an infinite while loop?",
+    "answer": "while(true) {}",
+    "code": ""
+  },
+  {
+    "id": 178,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "medium",
+    "type": "scenario",
+    "question": "Are infinite loops ever useful?",
+    "answer": "Yes, in server processes or game engines where termination is handled externally or via break.",
+    "code": ""
+  },
+  {
+    "id": 179,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What happens here?",
+    "answer": "The program freezes/prints 'A' forever.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nwhile(1) cout<<\"A\";\\n    return 0;\\n}"
+  },
+  {
+    "id": 180,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Why is this infinite?",
+    "answer": "Float precision prevents i from exactly equalling 1.0.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nfor(float i=0; i!=1.0; i+=0.1) cout<<i;\\n    return 0;\\n}"
+  },
+  {
+    "id": 181,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "while(1) vs for(;;)?",
+    "answer": "They are identical in behavior, compiling to the same machine code.",
+    "code": ""
+  },
+  {
+    "id": 182,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "Why is this infinite?",
+    "answer": "Because x is an unsigned integer, it can never be negative. When x becomes 0, x-- wraps around to the maximum unsigned value.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nunsigned int x=5; while(x>=0) x--; // Unsigned is never < 0\\n    return 0;\\n}"
+  },
+  {
+    "id": 183,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "Does this loop terminate?",
+    "answer": "Yes, because 'break' forces an exit on the first iteration.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nwhile(true) { break; }\\n    return 0;\\n}"
+  },
+  {
+    "id": 184,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "How to stop an infinite loop in the console?",
+    "answer": "Press Ctrl + C.",
+    "code": ""
+  },
+  {
+    "id": 185,
+    "topic": "Loops",
+    "subtopic": "Infinite loops",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What causes this while loop to be infinite?",
+    "answer": "Semicolon after while condition.",
+    "code": "#include <iostream>\\nusing namespace std;\\nint main() {\\nint i=0; while(i<5); i++;\\n    return 0;\\n}"
+  }
+]

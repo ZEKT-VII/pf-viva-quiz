@@ -1,0 +1,1852 @@
+[
+  {
+    "id": 186,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "What is a function? Why use functions?",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a function in C++?",
+    "answer": "A self-contained block of code that performs a specific task.",
+    "code": ""
+  },
+  {
+    "id": 187,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "What is a function? Why use functions?",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why do we use functions in programming?",
+    "answer": "To achieve code reusability, modularity, and easier debugging.",
+    "code": ""
+  },
+  {
+    "id": 188,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "What is a function? Why use functions?",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the main function in C++?",
+    "answer": "The entry point of any C++ program where execution begins.",
+    "code": ""
+  },
+  {
+    "id": 189,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "What is a function? Why use functions?",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Can a C++ program run without a main function?",
+    "answer": "No, the operating system looks for main() to start execution.",
+    "code": ""
+  },
+  {
+    "id": 190,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What are library functions?",
+    "answer": "Pre-defined functions provided by C++ standard libraries, like sqrt() or pow().",
+    "code": ""
+  },
+  {
+    "id": 191,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Which header file is needed for mathematical functions like sqrt()?",
+    "answer": "<cmath> or <math.h>",
+    "code": ""
+  },
+  {
+    "id": 192,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "User-defined functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a user-defined function?",
+    "answer": "A function created by the programmer to perform a specific task.",
+    "code": ""
+  },
+  {
+    "id": 193,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "User-defined functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What are the three essential parts of using a user-defined function?",
+    "answer": "Function declaration (prototype), function definition, and function call.",
+    "code": ""
+  },
+  {
+    "id": 194,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function prototypes",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a function prototype?",
+    "answer": "A declaration that tells the compiler about the function's name, return type, and parameters before its actual definition.",
+    "code": ""
+  },
+  {
+    "id": 195,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function prototypes",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Why is a forward declaration necessary sometimes?",
+    "answer": "If a function is called before it is defined, the compiler needs the prototype to know its signature.",
+    "code": ""
+  },
+  {
+    "id": 196,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does a void return type indicate?",
+    "answer": "It means the function does not return any value.",
+    "code": ""
+  },
+  {
+    "id": 197,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Can a function return multiple values directly using the return statement?",
+    "answer": "No, a function can only return a single value directly using the return statement.",
+    "code": ""
+  },
+  {
+    "id": 198,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Parameters vs arguments",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the difference between parameters and arguments?",
+    "answer": "Parameters are variables in the function declaration, while arguments are the actual values passed during the function call.",
+    "code": ""
+  },
+  {
+    "id": 199,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Parameters vs arguments",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What are formal parameters?",
+    "answer": "The variables defined in the function header that receive values from the calling function.",
+    "code": ""
+  },
+  {
+    "id": 200,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Parameters vs arguments",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What are actual arguments?",
+    "answer": "The variables or values passed to the function when it is called.",
+    "code": ""
+  },
+  {
+    "id": 201,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Default arguments",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a default argument?",
+    "answer": "A value provided in the function declaration automatically used if no argument is passed during the call.",
+    "code": ""
+  },
+  {
+    "id": 202,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Default arguments",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Can we have a default argument for the first parameter but not the second?",
+    "answer": "No, default arguments must be assigned from right to left.",
+    "code": ""
+  },
+  {
+    "id": 203,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Inline functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is an inline function?",
+    "answer": "A function expanded in line when it is called, saving function call overhead for small functions.",
+    "code": ""
+  },
+  {
+    "id": 204,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Inline functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Does the inline keyword guarantee the function will be inlined?",
+    "answer": "No, it's a request to the compiler, which may ignore it if the function is complex.",
+    "code": ""
+  },
+  {
+    "id": 205,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a local variable?",
+    "answer": "A variable declared inside a function or block, accessible only within that scope.",
+    "code": ""
+  },
+  {
+    "id": 206,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a global variable?",
+    "answer": "A variable declared outside all functions, accessible throughout the entire program.",
+    "code": ""
+  },
+  {
+    "id": 207,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What happens if a local variable has the same name as a global variable?",
+    "answer": "The local variable shadows (hides) the global variable within its scope.",
+    "code": ""
+  },
+  {
+    "id": 208,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function overloading",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is function overloading?",
+    "answer": "Having multiple functions with the same name but different parameter lists (types or number of parameters).",
+    "code": ""
+  },
+  {
+    "id": 209,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function overloading",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Can we overload functions based only on different return types?",
+    "answer": "No, the parameter list must differ.",
+    "code": ""
+  },
+  {
+    "id": 210,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a reference variable?",
+    "answer": "An alias or alternative name for an already existing variable.",
+    "code": ""
+  },
+  {
+    "id": 211,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to calculate the square root of 25.",
+    "answer": "sqrt(25);",
+    "code": ""
+  },
+  {
+    "id": 212,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to calculate 2 to the power of 3.",
+    "answer": "pow(2, 3);",
+    "code": ""
+  },
+  {
+    "id": 213,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Which function converts a lowercase character 'a' to uppercase?",
+    "answer": "toupper('a');",
+    "code": ""
+  },
+  {
+    "id": 214,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "User-defined functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write a function prototype for a function named 'add' that takes two integers and returns an integer.",
+    "answer": "int add(int, int);",
+    "code": ""
+  },
+  {
+    "id": 215,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write a function header for a function 'display' that takes no arguments and returns nothing.",
+    "answer": "void display()",
+    "code": ""
+  },
+  {
+    "id": 216,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "What keyword is used to send a value back from a function?",
+    "answer": "return",
+    "code": ""
+  },
+  {
+    "id": 217,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Default arguments",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write a function prototype for 'printArea' taking length and width (default 10) as integers.",
+    "answer": "void printArea(int length, int width = 10);",
+    "code": ""
+  },
+  {
+    "id": 218,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write a function header for 'swap' taking two integer references.",
+    "answer": "void swap(int &a, int &b)",
+    "code": ""
+  },
+  {
+    "id": 219,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Inline functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you declare a function named 'cube' as inline?",
+    "answer": "inline int cube(int s)",
+    "code": ""
+  },
+  {
+    "id": 220,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "How do you access a global variable 'x' if a local variable 'x' is in scope?",
+    "answer": "Using the scope resolution operator: ::x",
+    "code": ""
+  },
+  {
+    "id": 221,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to call a function 'multiply' passing variables x and y by value.",
+    "answer": "multiply(x, y);",
+    "code": ""
+  },
+  {
+    "id": 222,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "What does the abs() function return?",
+    "answer": "The absolute (positive) value of an integer.",
+    "code": ""
+  },
+  {
+    "id": 223,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Can a void function contain a return statement?",
+    "answer": "Yes, but only an empty 'return;' to exit the function.",
+    "code": ""
+  },
+  {
+    "id": 224,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Parameters vs arguments",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Identify the error: void func(int x, int y); ... func(int 5, int 10);",
+    "answer": "Data types should not be mentioned during the function call: func(5, 10);",
+    "code": ""
+  },
+  {
+    "id": 225,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function overloading",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write prototypes for overloaded 'area' functions for square (int) and rectangle (int, int).",
+    "answer": "int area(int); and int area(int, int);",
+    "code": ""
+  },
+  {
+    "id": 226,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Default arguments",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Identify the syntax error: void demo(int a = 5, int b);",
+    "answer": "Default arguments must be trailing; 'b' must also have a default if 'a' has one.",
+    "code": ""
+  },
+  {
+    "id": 227,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "User-defined functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Where is the function definition usually placed if the prototype is above main?",
+    "answer": "Below the main function.",
+    "code": ""
+  },
+  {
+    "id": 228,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "What is the default return type of main() in standard C++?",
+    "answer": "int",
+    "code": ""
+  },
+  {
+    "id": 229,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Which header is required for toupper() and tolower()?",
+    "answer": "<cctype>",
+    "code": ""
+  },
+  {
+    "id": 230,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "What is the lifetime of a local variable?",
+    "answer": "It is created when the block is entered and destroyed when the block exits.",
+    "code": ""
+  },
+  {
+    "id": 231,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between call by value and call by reference?",
+    "answer": "Call by value passes a copy, so original is unchanged. Call by reference passes the address, so original is modified.",
+    "code": ""
+  },
+  {
+    "id": 232,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Parameters vs arguments",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between formal and actual arguments?",
+    "answer": "Formal arguments are in function definition; actual arguments are passed in function call.",
+    "code": ""
+  },
+  {
+    "id": 233,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between local and global scope?",
+    "answer": "Local scope is limited to a block; global scope spans the entire file.",
+    "code": ""
+  },
+  {
+    "id": 234,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "User-defined functions",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between function declaration and definition?",
+    "answer": "Declaration tells the compiler about the function; definition provides the actual code/body.",
+    "code": ""
+  },
+  {
+    "id": 235,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between built-in and user-defined functions?",
+    "answer": "Built-in are provided by the language library; user-defined are written by the programmer.",
+    "code": ""
+  },
+  {
+    "id": 236,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between returning void and returning int?",
+    "answer": "void means no value is returned; int means an integer value must be returned to the caller.",
+    "code": ""
+  },
+  {
+    "id": 237,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Inline functions",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between a normal function and an inline function?",
+    "answer": "Normal functions have call overhead; inline functions replace the call with function code at compile time.",
+    "code": ""
+  },
+  {
+    "id": 238,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Built-in/library functions",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between abs() and fabs()?",
+    "answer": "abs() is for integers (<cstdlib>), fabs() is for floating-point numbers (<cmath>).",
+    "code": ""
+  },
+  {
+    "id": 239,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function prototypes",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between a prototype and a header?",
+    "answer": "A prototype is the declaration ending with a semicolon. A header is the first line of the definition without a semicolon.",
+    "code": ""
+  },
+  {
+    "id": 240,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Default arguments",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between a mandatory parameter and a default parameter?",
+    "answer": "A mandatory parameter requires an argument during call; a default parameter uses a pre-assigned value if omitted.",
+    "code": ""
+  },
+  {
+    "id": 241,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "When would you use pass by reference?",
+    "answer": "When you need the function to modify the original variables (e.g., swapping two values).",
+    "code": ""
+  },
+  {
+    "id": 242,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "When is pass by value preferred?",
+    "answer": "When you want to ensure the function does not accidentally modify the original data.",
+    "code": ""
+  },
+  {
+    "id": 243,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Default arguments",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "When would you use default arguments?",
+    "answer": "When a function is usually called with the same value for a parameter, but you want to allow overrides.",
+    "code": ""
+  },
+  {
+    "id": 244,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Inline functions",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "When should you make a function inline?",
+    "answer": "When the function is very short (1-2 lines) and called frequently inside a loop.",
+    "code": ""
+  },
+  {
+    "id": 245,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function overloading",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "When is function overloading useful?",
+    "answer": "When you need to perform the same conceptual operation on different data types or numbers of inputs.",
+    "code": ""
+  },
+  {
+    "id": 246,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Why should we avoid using global variables excessively?",
+    "answer": "They can be modified from anywhere, making debugging difficult and code harder to maintain.",
+    "code": ""
+  },
+  {
+    "id": 247,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "When would you use a bool return type?",
+    "answer": "When the function acts as a condition checker, returning true for success/validity and false otherwise.",
+    "code": ""
+  },
+  {
+    "id": 248,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "User-defined functions",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Why break a large program into functions?",
+    "answer": "To make it more manageable, readable, and easier for multiple people to work on simultaneously.",
+    "code": ""
+  },
+  {
+    "id": 249,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function prototypes",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: You wrote a function below main() without a prototype. What happens?",
+    "answer": "The compiler gives a 'was not declared in this scope' error because it doesn't know the function exists.",
+    "code": ""
+  },
+  {
+    "id": 250,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: You need a variable to retain its value between multiple function calls. What do you use?",
+    "answer": "A static local variable (or a global variable, though static is preferred for encapsulation).",
+    "code": ""
+  },
+  {
+    "id": 251,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Default arguments",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Default arguments must be from right to left. b should be assigned a default before a.",
+    "code": "void calc(int a = 5, int b) {}"
+  },
+  {
+    "id": 252,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Return types",
+    "difficulty": "easy",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "A function returning int must return a value. Missing return statement.",
+    "code": "int getScore() { \n cout << \"Score is 10\"; \n}"
+  },
+  {
+    "id": 253,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Parameters vs arguments",
+    "difficulty": "easy",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Data types should not be in the function call. Change to display(10);",
+    "code": "void display(int x) {} \n int main() { display(int 10); }"
+  },
+  {
+    "id": 254,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Cannot pass a literal (constant) by non-const reference.",
+    "code": "void increment(int &x) { x++; } \n int main() { increment(5); }"
+  },
+  {
+    "id": 255,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function prototypes",
+    "difficulty": "easy",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Missing semicolon at the end of the prototype.",
+    "code": "void printMessage() \n int main() { printMessage(); } \n void printMessage() {}"
+  },
+  {
+    "id": 256,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 10; }\n cout << x;\n}"
+  },
+  {
+    "id": 257,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 2; }\n cout << x;\n}"
+  },
+  {
+    "id": 258,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 1; }\n cout << x;\n}"
+  },
+  {
+    "id": 259,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 9; }\n cout << x;\n}"
+  },
+  {
+    "id": 260,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 1; }\n cout << x;\n}"
+  },
+  {
+    "id": 261,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 8; }\n cout << x;\n}"
+  },
+  {
+    "id": 262,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 8; }\n cout << x;\n}"
+  },
+  {
+    "id": 263,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 1; }\n cout << x;\n}"
+  },
+  {
+    "id": 264,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 1; }\n cout << x;\n}"
+  },
+  {
+    "id": 265,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "What is the scope error here?",
+    "answer": "Variable x is declared inside the if block and cannot be accessed outside it.",
+    "code": "int main() {\n if(true) { int x = 3; }\n cout << x;\n}"
+  },
+  {
+    "id": 266,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 5; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 267,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 4; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 268,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 2; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 269,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 3; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 270,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 5; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 271,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 5; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 272,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 2; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 273,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 3; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 274,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 2; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 275,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by value",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 (Call by value does not change the original variable)",
+    "code": "void change(int x) { x = x + 2; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 276,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "14 (Call by reference changes the original variable)",
+    "code": "void change(int &x) { x = x + 4; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 277,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "13 (Call by reference changes the original variable)",
+    "code": "void change(int &x) { x = x + 3; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 278,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "14 (Call by reference changes the original variable)",
+    "code": "void change(int &x) { x = x + 4; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 279,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "14 (Call by reference changes the original variable)",
+    "code": "void change(int &x) { x = x + 4; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 280,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Function call by reference",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "14 (Call by reference changes the original variable)",
+    "code": "void change(int &x) { x = x + 4; }\nint main() {\n int a = 10;\n change(a);\n cout << a;\n}"
+  },
+  {
+    "id": 281,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "7 4 (Local x hides global x, ::x accesses global)",
+    "code": "int x = 4;\nvoid show() {\n int x = 7;\n cout << x << \" \" << ::x;\n}\nint main() { show(); }"
+  },
+  {
+    "id": 282,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 1 (Local x hides global x, ::x accesses global)",
+    "code": "int x = 1;\nvoid show() {\n int x = 10;\n cout << x << \" \" << ::x;\n}\nint main() { show(); }"
+  },
+  {
+    "id": 283,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "10 2 (Local x hides global x, ::x accesses global)",
+    "code": "int x = 2;\nvoid show() {\n int x = 10;\n cout << x << \" \" << ::x;\n}\nint main() { show(); }"
+  },
+  {
+    "id": 284,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "9 4 (Local x hides global x, ::x accesses global)",
+    "code": "int x = 4;\nvoid show() {\n int x = 9;\n cout << x << \" \" << ::x;\n}\nint main() { show(); }"
+  },
+  {
+    "id": 285,
+    "topic": "Functions \u2014 Basics & Advanced",
+    "subtopic": "Scope of variables",
+    "difficulty": "hard",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "9 3 (Local x hides global x, ::x accesses global)",
+    "code": "int x = 3;\nvoid show() {\n int x = 9;\n cout << x << \" \" << ::x;\n}\nint main() { show(); }"
+  },
+  {
+    "id": 286,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is an array?",
+    "answer": "A collection of elements of the same data type stored in contiguous memory locations.",
+    "code": ""
+  },
+  {
+    "id": 287,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the base address of an array?",
+    "answer": "The memory address of the first element (index 0) of the array.",
+    "code": ""
+  },
+  {
+    "id": 288,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Accessing array elements (indexing)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is an index in an array?",
+    "answer": "An integer representing the position of an element in the array, starting from 0.",
+    "code": ""
+  },
+  {
+    "id": 289,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Accessing array elements (indexing)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What happens if you access an array out of bounds in C++?",
+    "answer": "It leads to undefined behavior, returning garbage values or causing a segmentation fault.",
+    "code": ""
+  },
+  {
+    "id": 290,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array traversal (using loops)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Which loop is most commonly used for array traversal?",
+    "answer": "The for loop, because the size of the array is usually known.",
+    "code": ""
+  },
+  {
+    "id": 291,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Can the size of an array be changed after declaration in standard C++?",
+    "answer": "No, arrays have a fixed size upon declaration.",
+    "code": ""
+  },
+  {
+    "id": 292,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is a C-string?",
+    "answer": "A one-dimensional array of characters terminated by a null character ('\\0').",
+    "code": ""
+  },
+  {
+    "id": 293,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Null terminator \\0",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the purpose of the null terminator?",
+    "answer": "It marks the end of a C-string so string functions know where to stop reading.",
+    "code": ""
+  },
+  {
+    "id": 294,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Null terminator \\0",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "How much memory does the null terminator take?",
+    "answer": "1 byte.",
+    "code": ""
+  },
+  {
+    "id": 295,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the difference between a character array and a string object?",
+    "answer": "A character array is a fixed-size low-level structure (C-string), while string object is a dynamic C++ STL class.",
+    "code": ""
+  },
+  {
+    "id": 296,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String input with cin",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the limitation of using 'cin' for string input?",
+    "answer": "It stops reading at the first whitespace (space, tab, or newline).",
+    "code": ""
+  },
+  {
+    "id": 297,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String input with cin",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "How does cin.getline() overcome cin's limitation?",
+    "answer": "It reads an entire line including spaces until the newline character is encountered.",
+    "code": ""
+  },
+  {
+    "id": 298,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Which header file is required for C-string functions like strlen()?",
+    "answer": "<cstring>",
+    "code": ""
+  },
+  {
+    "id": 299,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does strlen() do?",
+    "answer": "Returns the length of a C-string, excluding the null terminator.",
+    "code": ""
+  },
+  {
+    "id": 300,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does strcpy(s1, s2) do?",
+    "answer": "Copies the string s2 into s1, including the null terminator.",
+    "code": ""
+  },
+  {
+    "id": 301,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does strcat(s1, s2) do?",
+    "answer": "Appends (concatenates) string s2 to the end of string s1.",
+    "code": ""
+  },
+  {
+    "id": 302,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does strcmp(s1, s2) return if the strings are identical?",
+    "answer": "It returns 0.",
+    "code": ""
+  },
+  {
+    "id": 303,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What does strcmp return if s1 is alphabetically before s2?",
+    "answer": "A negative integer.",
+    "code": ""
+  },
+  {
+    "id": 304,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What is the difference between strcpy and strncpy?",
+    "answer": "strncpy copies a specified maximum number of characters, preventing buffer overflow.",
+    "code": ""
+  },
+  {
+    "id": 305,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What happens if an array is partially initialized?",
+    "answer": "The remaining elements are automatically initialized to zero.",
+    "code": ""
+  },
+  {
+    "id": 306,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "What happens if an array is completely uninitialized?",
+    "answer": "It contains garbage values (whatever was left in memory).",
+    "code": ""
+  },
+  {
+    "id": 307,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array operations",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "To find the maximum in an array, what should the max variable be initialized to initially?",
+    "answer": "The first element of the array (arr[0]).",
+    "code": ""
+  },
+  {
+    "id": 308,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array operations",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "To calculate the sum of array elements, what should the accumulator variable be initialized to?",
+    "answer": "0",
+    "code": ""
+  },
+  {
+    "id": 309,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Accessing array elements (indexing)",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "If an array has size N, what is the index of the last element?",
+    "answer": "N - 1",
+    "code": ""
+  },
+  {
+    "id": 310,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "easy",
+    "type": "conceptual",
+    "question": "Can we declare an array of size 0?",
+    "answer": "No, array size must be a constant integer greater than 0.",
+    "code": ""
+  },
+  {
+    "id": 311,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to declare an integer array named 'marks' of size 5.",
+    "answer": "int marks[5];",
+    "code": ""
+  },
+  {
+    "id": 312,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to declare and initialize an array with values 1, 2, 3.",
+    "answer": "int arr[] = {1, 2, 3};",
+    "code": ""
+  },
+  {
+    "id": 313,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Accessing array elements (indexing)",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to assign the value 10 to the 3rd element of array 'A'.",
+    "answer": "A[2] = 10;",
+    "code": ""
+  },
+  {
+    "id": 314,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Declare a C-string named 'name' initialized with \"Ali\".",
+    "answer": "char name[] = \"Ali\";",
+    "code": ""
+  },
+  {
+    "id": 315,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "If you initialize char word[5] = \"Hello\"; what is the error?",
+    "answer": "Size must be at least 6 to accommodate the null terminator '\\0'.",
+    "code": ""
+  },
+  {
+    "id": 316,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String input with cin",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to read a string with spaces into char buffer[50].",
+    "answer": "cin.getline(buffer, 50);",
+    "code": ""
+  },
+  {
+    "id": 317,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to copy string B into string A.",
+    "answer": "strcpy(A, B);",
+    "code": ""
+  },
+  {
+    "id": 318,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to find the length of C-string str.",
+    "answer": "int len = strlen(str);",
+    "code": ""
+  },
+  {
+    "id": 319,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to concatenate 'def' onto 'abc' stored in str1.",
+    "answer": "strcat(str1, \"def\");",
+    "code": ""
+  },
+  {
+    "id": 320,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array traversal (using loops)",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write a for loop header to traverse an array of size N.",
+    "answer": "for(int i = 0; i < N; i++)",
+    "code": ""
+  },
+  {
+    "id": 321,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Null terminator \\0",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the explicit character literal for the null terminator.",
+    "answer": "'\\0'",
+    "code": ""
+  },
+  {
+    "id": 322,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to compare string s1 and s2 and store the result in integer r.",
+    "answer": "int r = strcmp(s1, s2);",
+    "code": ""
+  },
+  {
+    "id": 323,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Write the syntax to append exactly 3 characters from s2 to s1.",
+    "answer": "strncat(s1, s2, 3);",
+    "code": ""
+  },
+  {
+    "id": 324,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Identify the syntax error: int arr[5] = {1,2,3,4,5,6};",
+    "answer": "Too many initializers. The array size is 5 but 6 values are provided.",
+    "code": ""
+  },
+  {
+    "id": 325,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "medium",
+    "type": "syntax",
+    "question": "Identify the error: int n=5; int arr[n];",
+    "answer": "In standard C++, array size must be a compile-time constant, not a variable (Variable Length Arrays are non-standard).",
+    "code": ""
+  },
+  {
+    "id": 326,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String input with cin",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between cin and cin.getline()?",
+    "answer": "cin stops at whitespace; cin.getline() reads an entire line including spaces.",
+    "code": ""
+  },
+  {
+    "id": 327,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between 'A' and \"A\"?",
+    "answer": "'A' is a single character (1 byte). \"A\" is a C-string containing 'A' and '\\0' (2 bytes).",
+    "code": ""
+  },
+  {
+    "id": 328,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between strcpy and strcat?",
+    "answer": "strcpy overwrites the destination string; strcat appends to the end of the destination string.",
+    "code": ""
+  },
+  {
+    "id": 329,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between strcmp and assignment operator == for C-strings?",
+    "answer": "strcmp compares character by character. == compares the memory addresses of the two C-strings.",
+    "code": ""
+  },
+  {
+    "id": 330,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Null terminator \\0",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between string size and string length?",
+    "answer": "Size is total allocated memory. Length (strlen) is the number of characters before the null terminator.",
+    "code": ""
+  },
+  {
+    "id": 331,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Accessing array elements (indexing)",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between arr[0] and arr[1]?",
+    "answer": "arr[0] is the 1st element, arr[1] is the 2nd element.",
+    "code": ""
+  },
+  {
+    "id": 332,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between int a[5]; and int a[5]={0};?",
+    "answer": "First contains garbage. Second initializes all elements to 0.",
+    "code": ""
+  },
+  {
+    "id": 333,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between char str[]=\"Hi\"; and char str[3]={'H','i','\\0'};?",
+    "answer": "They are functionally equivalent and take 3 bytes.",
+    "code": ""
+  },
+  {
+    "id": 334,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between strcpy and strncpy?",
+    "answer": "strncpy allows specifying a maximum number of characters to copy to avoid buffer overflow.",
+    "code": ""
+  },
+  {
+    "id": 335,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array traversal (using loops)",
+    "difficulty": "medium",
+    "type": "comparison",
+    "question": "Difference between iterating from 0 to N-1 vs 1 to N?",
+    "answer": "0 to N-1 accesses valid indices. 1 to N skips the first element and accesses an out-of-bounds index (N).",
+    "code": ""
+  },
+  {
+    "id": 336,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array operations",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: You need to find if a student passed by checking all marks. What operation is this?",
+    "answer": "Searching (specifically, linear search) through the array.",
+    "code": ""
+  },
+  {
+    "id": 337,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String input with cin",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: Taking a full name 'Ali Khan' from the user. Which input method is best?",
+    "answer": "cin.getline() because it reads spaces.",
+    "code": ""
+  },
+  {
+    "id": 338,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: You want to store a 10-letter password. What should the char array size be?",
+    "answer": "At least 11, to accommodate the null terminator.",
+    "code": ""
+  },
+  {
+    "id": 339,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: You need to check if a user inputted 'Yes' or 'No'. Which function do you use?",
+    "answer": "strcmp() to compare the input with \"Yes\" and \"No\".",
+    "code": ""
+  },
+  {
+    "id": 340,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array operations",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: Finding the highest scorer in a class. What algorithm logic is applied?",
+    "answer": "Finding the Maximum value in an array.",
+    "code": ""
+  },
+  {
+    "id": 341,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: A loop prints 5 valid numbers and 1 garbage value. What happened?",
+    "answer": "Off-by-one error (loop ran one time too many, accessing out of bounds).",
+    "code": ""
+  },
+  {
+    "id": 342,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array declaration and initialization",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: You need an array for 100 students but only know 10 initially. What do you do?",
+    "answer": "Initialize an array of size 100 and keep a counter for the number of filled slots.",
+    "code": ""
+  },
+  {
+    "id": 343,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: Combining first name and last name into a full name variable.",
+    "answer": "Use strcpy to copy the first name, then strcat to add a space, then strcat to add the last name.",
+    "code": ""
+  },
+  {
+    "id": 344,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Null terminator \\0",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: A string prints 'Hello' followed by random symbols. Why?",
+    "answer": "The string lacks a null terminator '\\0' at the end.",
+    "code": ""
+  },
+  {
+    "id": 345,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Array traversal (using loops)",
+    "difficulty": "hard",
+    "type": "scenario",
+    "question": "Scenario: Processing array elements in reverse order. How to set the loop?",
+    "answer": "for(int i = size - 1; i >= 0; i--)",
+    "code": ""
+  },
+  {
+    "id": 346,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Out of bounds. The last valid index is 4. Change loop condition to i < 5.",
+    "code": "int arr[5]; \n for(int i=0; i<=5; i++) { arr[i] = 0; }"
+  },
+  {
+    "id": 347,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Character arrays as C-strings",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Cannot assign a string to an array after declaration. Use strcpy(name, \"Ali\");",
+    "code": "char name[10]; \n name = \"Ali\";"
+  },
+  {
+    "id": 348,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String input with cin",
+    "difficulty": "easy",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "cin.getline requires two arguments (array, size).",
+    "code": "char name[20]; \n cin.getline(name);"
+  },
+  {
+    "id": 349,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "debugging",
+    "question": "Find the error.",
+    "answer": "Comparing C-strings with == compares addresses, not content. Use strcmp.",
+    "code": "char s1[]=\"hi\", s2[]=\"hi\"; \n if(s1 == s2) cout << \"Same\";"
+  },
+  {
+    "id": 350,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What is the logical error here?",
+    "answer": "It calculates sum but doesn't divide by N to find the average.",
+    "code": "int sum = 0, n = 9;\nfor(int i=0; i<n; i++) sum += arr[i];\ncout << sum;"
+  },
+  {
+    "id": 351,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What is the logical error here?",
+    "answer": "It calculates sum but doesn't divide by N to find the average.",
+    "code": "int sum = 0, n = 3;\nfor(int i=0; i<n; i++) sum += arr[i];\ncout << sum;"
+  },
+  {
+    "id": 352,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What is the logical error here?",
+    "answer": "It calculates sum but doesn't divide by N to find the average.",
+    "code": "int sum = 0, n = 3;\nfor(int i=0; i<n; i++) sum += arr[i];\ncout << sum;"
+  },
+  {
+    "id": 353,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What is the logical error here?",
+    "answer": "It calculates sum but doesn't divide by N to find the average.",
+    "code": "int sum = 0, n = 5;\nfor(int i=0; i<n; i++) sum += arr[i];\ncout << sum;"
+  },
+  {
+    "id": 354,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What is the logical error here?",
+    "answer": "It calculates sum but doesn't divide by N to find the average.",
+    "code": "int sum = 0, n = 8;\nfor(int i=0; i<n; i++) sum += arr[i];\ncout << sum;"
+  },
+  {
+    "id": 355,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "hard",
+    "type": "debugging",
+    "question": "What is the logical error here?",
+    "answer": "It calculates sum but doesn't divide by N to find the average.",
+    "code": "int sum = 0, n = 1;\nfor(int i=0; i<n; i++) sum += arr[i];\ncout << sum;"
+  },
+  {
+    "id": 356,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "0 (Partially initialized arrays set remaining elements to 0)",
+    "code": "int a[3] = { 2, 8 };\ncout << a[2];"
+  },
+  {
+    "id": 357,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "0 (Partially initialized arrays set remaining elements to 0)",
+    "code": "int a[3] = { 2, 9 };\ncout << a[2];"
+  },
+  {
+    "id": 358,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "0 (Partially initialized arrays set remaining elements to 0)",
+    "code": "int a[3] = { 4, 8 };\ncout << a[2];"
+  },
+  {
+    "id": 359,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "0 (Partially initialized arrays set remaining elements to 0)",
+    "code": "int a[3] = { 2, 6 };\ncout << a[2];"
+  },
+  {
+    "id": 360,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "Common array errors",
+    "difficulty": "easy",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "0 (Partially initialized arrays set remaining elements to 0)",
+    "code": "int a[3] = { 5, 6 };\ncout << a[2];"
+  },
+  {
+    "id": 361,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "3 4 (strlen counts characters, sizeof includes the null terminator)",
+    "code": "char str[] = \"ABC\";\ncout << strlen(str) << \" \" << sizeof(str);"
+  },
+  {
+    "id": 362,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "3 4 (strlen counts characters, sizeof includes the null terminator)",
+    "code": "char str[] = \"DBC\";\ncout << strlen(str) << \" \" << sizeof(str);"
+  },
+  {
+    "id": 363,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "3 4 (strlen counts characters, sizeof includes the null terminator)",
+    "code": "char str[] = \"VBC\";\ncout << strlen(str) << \" \" << sizeof(str);"
+  },
+  {
+    "id": 364,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "3 4 (strlen counts characters, sizeof includes the null terminator)",
+    "code": "char str[] = \"OBC\";\ncout << strlen(str) << \" \" << sizeof(str);"
+  },
+  {
+    "id": 365,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "3 4 (strlen counts characters, sizeof includes the null terminator)",
+    "code": "char str[] = \"ZBC\";\ncout << strlen(str) << \" \" << sizeof(str);"
+  },
+  {
+    "id": 366,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Hi Bye",
+    "code": "char s1[10] = \"Hi\";\nchar s2[] = \" Bye\";\nstrcat(s1, s2);\ncout << s1;"
+  },
+  {
+    "id": 367,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Hi Bye",
+    "code": "char s1[10] = \"Hi\";\nchar s2[] = \" Bye\";\nstrcat(s1, s2);\ncout << s1;"
+  },
+  {
+    "id": 368,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Hi Bye",
+    "code": "char s1[10] = \"Hi\";\nchar s2[] = \" Bye\";\nstrcat(s1, s2);\ncout << s1;"
+  },
+  {
+    "id": 369,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Hi Bye",
+    "code": "char s1[10] = \"Hi\";\nchar s2[] = \" Bye\";\nstrcat(s1, s2);\ncout << s1;"
+  },
+  {
+    "id": 370,
+    "topic": "1D Arrays & Strings",
+    "subtopic": "String library functions",
+    "difficulty": "medium",
+    "type": "output",
+    "question": "What will be the output?",
+    "answer": "Hi Bye",
+    "code": "char s1[10] = \"Hi\";\nchar s2[] = \" Bye\";\nstrcat(s1, s2);\ncout << s1;"
+  }
+]
